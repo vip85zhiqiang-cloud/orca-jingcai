@@ -1,0 +1,9872 @@
+{
+ "fetched_at": "2026-12-30 12:05-12:10 CST",
+ "source": "500彩票网 odds.500.com 指数页",
+ "url_pattern": "https://odds.500.com/fenxi/{ouzhi|yazhi|daxiao}-{fid}.shtml",
+ "note": "500页面公司名部分脱敏为星号，cid为页面公司编号；欧赔数组[主,平,客]；亚盘结构为home_water(主水)/handicap_ref(有符号盘口数值,负=主让)/handicap_text/away_water；大小球over_water/line(盘口数值)/line_text/under_water。欧赔首行初盘、次行即时；亚盘/大小球首表即时、次表初盘。",
+ "matches": {
+  "周三001": {
+   "fid": "1450916",
+   "titles": {
+    "ouzhi": "布里斯班狮吼VS珀斯光荣(2026/2027澳超)-百家欧指-500彩票网",
+    "yazhi": "布里斯班狮吼VS珀斯光荣(2026/2027澳超)-亚指对比-500彩票网",
+    "daxiao": "布里斯班狮吼VS珀斯光荣(2026/2027澳超)-大小对比-500彩票网"
+   },
+   "ouzhi": [
+    {
+     "cid": "1",
+     "name": "官*",
+     "data_time": "2026-12-30 09:15:42",
+     "init": [
+      1.7,
+      3.54,
+      3.72
+     ],
+     "live": [
+      1.68,
+      3.48,
+      3.9
+     ]
+    },
+    {
+     "cid": "293",
+     "name": "威***",
+     "data_time": "2026-12-30 08:02:17",
+     "init": [
+      1.83,
+      3.5,
+      3.8
+     ],
+     "live": [
+      1.8,
+      3.6,
+      3.9
+     ]
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "data_time": "2026-12-30 06:08:31",
+     "init": [
+      1.87,
+      3.53,
+      3.22
+     ],
+     "live": [
+      1.8,
+      3.58,
+      3.43
+     ]
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "data_time": "2026-12-30 06:40:46",
+     "init": [
+      1.91,
+      3.75,
+      3.75
+     ],
+     "live": [
+      1.85,
+      3.75,
+      3.9
+     ]
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "data_time": "2026-12-30 11:57:43",
+     "init": [
+      1.83,
+      3.75,
+      3.8
+     ],
+     "live": [
+      1.83,
+      3.8,
+      3.9
+     ]
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "data_time": "2026-12-30 09:20:29",
+     "init": [
+      1.83,
+      3.9,
+      3.95
+     ],
+     "live": [
+      1.83,
+      3.85,
+      3.95
+     ]
+    },
+    {
+     "cid": "8",
+     "name": "S***",
+     "data_time": "2026-12-30 06:09:38",
+     "init": [
+      1.9,
+      3.6,
+      3.6
+     ],
+     "live": [
+      1.8,
+      3.6,
+      3.75
+     ]
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "data_time": "2026-12-30 11:09:15",
+     "init": [
+      1.9,
+      3.95,
+      3.7
+     ],
+     "live": [
+      1.89,
+      3.95,
+      3.75
+     ]
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "data_time": "2026-12-30 10:34:05",
+     "init": [
+      1.89,
+      3.7,
+      3.8
+     ],
+     "live": [
+      1.86,
+      3.6,
+      3.8
+     ]
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "data_time": "2026-12-30 11:55:48",
+     "init": [
+      1.8,
+      3.75,
+      4.0
+     ],
+     "live": [
+      1.83,
+      3.7,
+      3.9
+     ]
+    },
+    {
+     "cid": "12",
+     "name": "O*****",
+     "data_time": "2026-12-30 10:48:31",
+     "init": [
+      1.78,
+      3.4,
+      3.5
+     ],
+     "live": [
+      1.77,
+      3.4,
+      3.6
+     ]
+    },
+    {
+     "cid": "11",
+     "name": "B***",
+     "data_time": "2026-12-30 06:40:43",
+     "init": [
+      1.87,
+      3.7,
+      3.7
+     ],
+     "live": [
+      1.83,
+      3.7,
+      3.9
+     ]
+    },
+    {
+     "cid": "13",
+     "name": "G**********",
+     "data_time": "2026-12-30 06:42:35",
+     "init": [
+      1.85,
+      3.7,
+      3.75
+     ],
+     "live": [
+      1.83,
+      3.7,
+      3.9
+     ]
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "data_time": "2026-12-30 11:50:56",
+     "init": [
+      1.93,
+      3.7,
+      3.69
+     ],
+     "live": [
+      1.91,
+      3.89,
+      3.98
+     ]
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "data_time": "2026-12-30 09:22:51",
+     "init": [
+      1.78,
+      3.5,
+      3.8
+     ],
+     "live": [
+      1.82,
+      3.5,
+      3.9
+     ]
+    },
+    {
+     "cid": "14",
+     "name": "C****",
+     "data_time": "2026-12-30 10:51:49",
+     "init": [
+      1.91,
+      3.75,
+      3.8
+     ],
+     "live": [
+      1.85,
+      3.8,
+      3.9
+     ]
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "data_time": "2026-12-30 11:59:17",
+     "init": [
+      1.95,
+      3.35,
+      3.45
+     ],
+     "live": [
+      1.87,
+      3.53,
+      3.79
+     ]
+    },
+    {
+     "cid": "291",
+     "name": "U***********",
+     "data_time": "2026-12-30 04:38:36",
+     "init": [
+      1.89,
+      3.65,
+      3.6
+     ],
+     "live": [
+      1.93,
+      3.45,
+      3.6
+     ]
+    },
+    {
+     "cid": "275",
+     "name": "S****************",
+     "data_time": "2026-12-30 06:54:14",
+     "init": [
+      1.87,
+      3.7,
+      3.7
+     ],
+     "live": [
+      1.83,
+      3.7,
+      3.9
+     ]
+    },
+    {
+     "cid": "127",
+     "name": "I**********",
+     "data_time": "2026-12-29 10:48:21",
+     "init": [
+      1.92,
+      3.6,
+      3.55
+     ],
+     "live": [
+      1.92,
+      3.6,
+      3.55
+     ]
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "data_time": "2026-12-30 11:55:08",
+     "init": [
+      1.94,
+      3.6,
+      3.5
+     ],
+     "live": [
+      1.86,
+      3.8,
+      4.0
+     ]
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "data_time": "2026-12-30 10:07:51",
+     "init": [
+      1.7,
+      3.6,
+      3.75
+     ],
+     "live": [
+      1.66,
+      3.65,
+      3.9
+     ]
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "data_time": "2026-12-30 11:56:07",
+     "init": [
+      1.94,
+      3.6,
+      3.5
+     ],
+     "live": [
+      1.86,
+      3.8,
+      4.0
+     ]
+    },
+    {
+     "cid": "15",
+     "name": "E******",
+     "data_time": "2026-12-30 10:39:17",
+     "init": [
+      1.87,
+      3.55,
+      3.65
+     ],
+     "live": [
+      1.8,
+      3.6,
+      3.8
+     ]
+    },
+    {
+     "cid": "1487",
+     "name": "8*******",
+     "data_time": "2026-12-30 06:15:39",
+     "init": [
+      1.83,
+      3.6,
+      3.8
+     ],
+     "live": [
+      1.8,
+      3.6,
+      3.9
+     ]
+    },
+    {
+     "cid": "1488",
+     "name": "大**",
+     "data_time": "2026-12-30 09:24:18",
+     "init": [
+      1.84,
+      3.9,
+      4.0
+     ],
+     "live": [
+      1.86,
+      3.9,
+      4.0
+     ]
+    },
+    {
+     "cid": "18",
+     "name": "必*",
+     "data_time": "2026-12-30 06:09:08",
+     "init": [
+      1.94,
+      3.6,
+      3.55
+     ],
+     "live": [
+      1.85,
+      3.8,
+      4.0
+     ]
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "data_time": "2026-12-30 10:34:43",
+     "init": [
+      1.79,
+      3.7,
+      3.9
+     ],
+     "live": [
+      1.88,
+      3.8,
+      3.9
+     ]
+    },
+    {
+     "cid": "1259",
+     "name": "1****",
+     "data_time": "2026-12-30 06:12:18",
+     "init": [
+      1.87,
+      3.97,
+      4.02
+     ],
+     "live": [
+      1.87,
+      3.86,
+      4.13
+     ]
+    },
+    {
+     "cid": "103",
+     "name": "E*****",
+     "data_time": "2026-12-30 10:39:59",
+     "init": [
+      1.7,
+      3.85,
+      3.85
+     ],
+     "live": [
+      1.77,
+      3.85,
+      3.8
+     ]
+    }
+   ],
+   "yazhi": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.8,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.91
+     },
+     "init": {
+      "home_water": 0.8,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.91
+     },
+     "live_time": "12-22 18:01",
+     "init_time": "12-22 18:01"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.8,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.98
+     },
+     "init": {
+      "home_water": 0.87,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.91
+     },
+     "live_time": "12-30 06:09",
+     "init_time": "12-25 16:08"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.8,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.91
+     },
+     "init": {
+      "home_water": 0.83,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.85
+     },
+     "live_time": "12-30 11:05",
+     "init_time": "12-27 17:42"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.85,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.95
+     },
+     "init": {
+      "home_water": 0.83,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.98
+     },
+     "live_time": "12-30 11:54",
+     "init_time": "12-20 21:40"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.83,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.95
+     },
+     "init": {
+      "home_water": 0.83,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.95
+     },
+     "live_time": "12-30 09:24",
+     "init_time": "12-21 23:12"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.89,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 1.0
+     },
+     "init": {
+      "home_water": 0.9,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.98
+     },
+     "live_time": "12-30 12:01",
+     "init_time": "12-22 20:37"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.88,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.99
+     },
+     "init": {
+      "home_water": 0.9,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.92
+     },
+     "live_time": "12-30 10:34",
+     "init_time": "12-24 22:44"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 1.09,
+      "handicap_text": "半球/一球 升",
+      "handicap_ref": -0.75,
+      "away_water": 0.78
+     },
+     "init": {
+      "home_water": 0.43,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 1.98
+     },
+     "live_time": "12-30 06:13",
+     "init_time": "12-20 18:37"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.83,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.97
+     },
+     "init": {
+      "home_water": 0.81,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.99
+     },
+     "live_time": "12-30 11:56",
+     "init_time": "12-20 19:28"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.92,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.99
+     },
+     "init": {
+      "home_water": 0.93,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.88
+     },
+     "live_time": "12-30 10:34",
+     "init_time": "12-22 16:41"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.87,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 1.03
+     },
+     "init": {
+      "home_water": 0.95,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.95
+     },
+     "live_time": "12-30 10:19",
+     "init_time": "12-29 16:52"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.86,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 1.04
+     },
+     "init": {
+      "home_water": 0.95,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.93
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-27 17:42"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.98,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 0.79
+     },
+     "init": {
+      "home_water": 1.03,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 0.75
+     },
+     "live_time": "12-30 10:08",
+     "init_time": "12-27 02:35"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.86,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 1.04
+     },
+     "init": {
+      "home_water": 0.95,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.93
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-27 17:42"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.84,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.96
+     },
+     "init": {
+      "home_water": 0.8,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.95
+     },
+     "live_time": "12-30 10:41",
+     "init_time": "12-20 18:27"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:02:34",
+     "live": {
+      "home_water": 0.87,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 1.03
+     },
+     "init": {
+      "home_water": 0.86,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 1.02
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 01:48"
+    }
+   ],
+   "daxiao": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.67,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.1
+     },
+     "init": {
+      "over_water": 0.7,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "live_time": "12-30 10:48",
+     "init_time": "12-20 19:24"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.89,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.83
+     },
+     "init": {
+      "over_water": 0.86,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.86
+     },
+     "live_time": "12-30 06:09",
+     "init_time": "12-25 16:08"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.67,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "init": {
+      "over_water": 0.7,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "live_time": "12-30 10:47",
+     "init_time": "12-23 12:08"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.9,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.9
+     },
+     "init": {
+      "over_water": 0.95,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.85
+     },
+     "live_time": "12-30 10:59",
+     "init_time": "12-20 21:40"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.7,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.1
+     },
+     "init": {
+      "over_water": 0.75,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "live_time": "12-30 10:50",
+     "init_time": "12-21 23:12"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.98,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.9
+     },
+     "init": {
+      "over_water": 0.94,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.92
+     },
+     "live_time": "12-30 12:01",
+     "init_time": "12-22 20:37"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.94,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.91
+     },
+     "init": {
+      "over_water": 0.89,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.91
+     },
+     "live_time": "12-30 11:51",
+     "init_time": "12-24 22:44"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.91,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.88
+     },
+     "init": {
+      "over_water": 0.93,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.86
+     },
+     "live_time": "12-30 11:23",
+     "init_time": "12-20 19:28"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.97,
+      "line_text": "2.5/3↑",
+      "line": 2.75,
+      "under_water": 0.88
+     },
+     "init": {
+      "over_water": 0.81,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.07
+     },
+     "live_time": "12-30 06:13",
+     "init_time": "12-20 18:37"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.97,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.92
+     },
+     "init": {
+      "over_water": 0.89,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.91
+     },
+     "live_time": "12-30 11:51",
+     "init_time": "12-22 16:41"
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.9,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.88
+     },
+     "init": {
+      "over_water": 0.93,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.78
+     },
+     "live_time": "12-30 10:50",
+     "init_time": "12-20 18:36"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.95,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.93
+     },
+     "init": {
+      "over_water": 0.98,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.9
+     },
+     "live_time": "12-30 08:57",
+     "init_time": "12-29 16:09"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.91,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.97
+     },
+     "init": {
+      "over_water": 0.94,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.92
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-27 17:42"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.81,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.89
+     },
+     "init": {
+      "over_water": 0.81,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.89
+     },
+     "live_time": "12-27 02:35",
+     "init_time": "12-27 02:35"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.9,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.98
+     },
+     "init": {
+      "over_water": 0.94,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.92
+     },
+     "live_time": "12-30 11:41",
+     "init_time": "12-27 17:42"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.92,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.88
+     },
+     "init": {
+      "over_water": 0.95,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.8
+     },
+     "live_time": "12-30 11:33",
+     "init_time": "12-20 18:27"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:03:16",
+     "live": {
+      "over_water": 0.88,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.98,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.88
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 01:48"
+    }
+   ],
+   "urls": {
+    "ouzhi": "https://odds.500.com/fenxi/ouzhi-1450916.shtml",
+    "yazhi": "https://odds.500.com/fenxi/yazhi-1450916.shtml",
+    "daxiao": "https://odds.500.com/fenxi/daxiao-1450916.shtml"
+   }
+  },
+  "周三002": {
+   "fid": "1420614",
+   "titles": {
+    "ouzhi": "曼彻斯特联VS桑德兰(2026/2027英超)-百家欧指-500彩票网",
+    "yazhi": "曼彻斯特联VS桑德兰(2026/2027英超)-亚指对比-500彩票网",
+    "daxiao": "曼彻斯特联VS桑德兰(2026/2027英超)-大小对比-500彩票网"
+   },
+   "ouzhi": [
+    {
+     "cid": "1",
+     "name": "官*",
+     "data_time": "2026-12-29 09:58:04",
+     "init": [
+      1.41,
+      4.1,
+      5.4
+     ],
+     "live": [
+      1.41,
+      4.1,
+      5.4
+     ]
+    },
+    {
+     "cid": "293",
+     "name": "威***",
+     "data_time": "2026-12-29 01:33:48",
+     "init": [
+      1.73,
+      3.6,
+      4.6
+     ],
+     "live": [
+      1.55,
+      4.2,
+      5.0
+     ]
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "data_time": "2026-12-30 10:59:24",
+     "init": [
+      1.53,
+      3.88,
+      4.95
+     ],
+     "live": [
+      1.45,
+      4.4,
+      5.1
+     ]
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "data_time": "2026-12-30 08:13:56",
+     "init": [
+      1.65,
+      4.0,
+      5.0
+     ],
+     "live": [
+      1.57,
+      4.2,
+      5.25
+     ]
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "data_time": "2026-12-30 11:23:25",
+     "init": [
+      1.7,
+      3.7,
+      4.75
+     ],
+     "live": [
+      1.57,
+      4.33,
+      5.5
+     ]
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "data_time": "2026-12-30 11:26:12",
+     "init": [
+      1.65,
+      4.0,
+      5.0
+     ],
+     "live": [
+      1.6,
+      4.2,
+      5.25
+     ]
+    },
+    {
+     "cid": "8",
+     "name": "S***",
+     "data_time": "2026-12-30 00:07:43",
+     "init": [
+      1.62,
+      4.0,
+      5.25
+     ],
+     "live": [
+      1.57,
+      4.25,
+      5.25
+     ]
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "data_time": "2026-12-29 08:27:52",
+     "init": [
+      1.69,
+      4.05,
+      4.9
+     ],
+     "live": [
+      1.58,
+      4.35,
+      5.6
+     ]
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "data_time": "2026-12-30 10:19:24",
+     "init": [
+      1.62,
+      3.9,
+      5.0
+     ],
+     "live": [
+      1.57,
+      4.2,
+      5.2
+     ]
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "data_time": "2026-12-30 10:48:18",
+     "init": [
+      1.73,
+      3.75,
+      4.33
+     ],
+     "live": [
+      1.53,
+      4.1,
+      5.5
+     ]
+    },
+    {
+     "cid": "12",
+     "name": "O*****",
+     "data_time": "2026-12-30 11:42:39",
+     "init": [
+      1.62,
+      4.0,
+      4.8
+     ],
+     "live": [
+      1.57,
+      4.2,
+      5.0
+     ]
+    },
+    {
+     "cid": "11",
+     "name": "B***",
+     "data_time": "2026-12-30 11:33:06",
+     "init": [
+      1.63,
+      4.1,
+      5.0
+     ],
+     "live": [
+      1.58,
+      4.2,
+      5.25
+     ]
+    },
+    {
+     "cid": "13",
+     "name": "G**********",
+     "data_time": "2026-12-30 11:42:58",
+     "init": [
+      1.63,
+      4.1,
+      5.0
+     ],
+     "live": [
+      1.58,
+      4.2,
+      5.25
+     ]
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "data_time": "2026-12-30 11:21:33",
+     "init": [
+      1.65,
+      3.99,
+      4.81
+     ],
+     "live": [
+      1.61,
+      4.49,
+      5.25
+     ]
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "data_time": "2026-12-30 11:23:44",
+     "init": [
+      1.69,
+      3.45,
+      4.8
+     ],
+     "live": [
+      1.58,
+      4.0,
+      5.6
+     ]
+    },
+    {
+     "cid": "14",
+     "name": "C****",
+     "data_time": "2026-12-29 19:28:52",
+     "init": [
+      1.65,
+      4.0,
+      5.0
+     ],
+     "live": [
+      1.6,
+      4.2,
+      5.25
+     ]
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "data_time": "2026-12-30 11:56:48",
+     "init": [
+      1.64,
+      3.67,
+      4.54
+     ],
+     "live": [
+      1.58,
+      3.81,
+      4.87
+     ]
+    },
+    {
+     "cid": "291",
+     "name": "U***********",
+     "data_time": "2026-12-29 22:32:20",
+     "init": [
+      1.7,
+      4.0,
+      5.1
+     ],
+     "live": [
+      1.57,
+      4.35,
+      5.5
+     ]
+    },
+    {
+     "cid": "275",
+     "name": "S****************",
+     "data_time": "2026-12-30 11:34:27",
+     "init": [
+      1.65,
+      4.1,
+      5.0
+     ],
+     "live": [
+      1.6,
+      4.33,
+      5.25
+     ]
+    },
+    {
+     "cid": "127",
+     "name": "I**********",
+     "data_time": "2026-12-24 14:56:06",
+     "init": [
+      1.68,
+      3.8,
+      4.5
+     ],
+     "live": [
+      1.56,
+      4.05,
+      5.2
+     ]
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "data_time": "2026-12-30 12:01:26",
+     "init": [
+      1.68,
+      3.8,
+      4.5
+     ],
+     "live": [
+      1.59,
+      4.25,
+      5.4
+     ]
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "data_time": "2026-12-30 09:34:10",
+     "init": [
+      1.43,
+      4.05,
+      5.5
+     ],
+     "live": [
+      1.42,
+      4.05,
+      5.6
+     ]
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "data_time": "2026-12-30 11:57:57",
+     "init": [
+      1.68,
+      3.8,
+      4.5
+     ],
+     "live": [
+      1.56,
+      4.3,
+      5.7
+     ]
+    },
+    {
+     "cid": "15",
+     "name": "E******",
+     "data_time": "2026-12-30 00:50:44",
+     "init": [
+      1.6,
+      4.0,
+      5.2
+     ],
+     "live": [
+      1.53,
+      4.4,
+      5.4
+     ]
+    },
+    {
+     "cid": "1487",
+     "name": "8*******",
+     "data_time": "2026-12-28 04:24:16",
+     "init": [
+      1.72,
+      3.6,
+      4.5
+     ],
+     "live": [
+      1.6,
+      4.0,
+      5.0
+     ]
+    },
+    {
+     "cid": "1488",
+     "name": "大**",
+     "data_time": "2026-12-30 11:26:48",
+     "init": [
+      1.61,
+      4.2,
+      5.4
+     ],
+     "live": [
+      1.59,
+      4.4,
+      5.4
+     ]
+    },
+    {
+     "cid": "18",
+     "name": "必*",
+     "data_time": "2026-12-29 18:27:38",
+     "init": [
+      1.68,
+      2.88,
+      3.3
+     ],
+     "live": [
+      1.57,
+      4.4,
+      5.5
+     ]
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "data_time": "2026-12-30 11:21:16",
+     "init": [
+      1.71,
+      3.8,
+      4.5
+     ],
+     "live": [
+      1.57,
+      4.3,
+      5.25
+     ]
+    },
+    {
+     "cid": "1259",
+     "name": "1****",
+     "data_time": "2026-12-29 01:27:06",
+     "init": [
+      1.78,
+      3.91,
+      5.04
+     ],
+     "live": [
+      1.6,
+      4.57,
+      5.8
+     ]
+    },
+    {
+     "cid": "103",
+     "name": "E*****",
+     "data_time": "2026-12-30 11:26:34",
+     "init": [
+      1.6,
+      4.1,
+      5.2
+     ],
+     "live": [
+      1.6,
+      4.3,
+      5.4
+     ]
+    }
+   ],
+   "yazhi": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.83,
+      "handicap_text": "一球 升",
+      "handicap_ref": -1.0,
+      "away_water": 0.75
+     },
+     "init": {
+      "home_water": 1.0,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 0.73
+     },
+     "live_time": "12-30 11:35",
+     "init_time": "12-20 07:13"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.94,
+      "handicap_text": "一球 升",
+      "handicap_ref": -1.0,
+      "away_water": 0.9
+     },
+     "init": {
+      "home_water": 0.78,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 1.06
+     },
+     "live_time": "12-30 11:00",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.57,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 1.25
+     },
+     "init": {
+      "home_water": 0.6,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 1.2
+     },
+     "live_time": "12-28 07:04",
+     "init_time": "12-27 17:42"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.98,
+      "handicap_text": "一球 升",
+      "handicap_ref": -1.0,
+      "away_water": 0.88
+     },
+     "init": {
+      "home_water": 0.95,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 0.9
+     },
+     "live_time": "12-30 11:39",
+     "init_time": "12-20 02:15"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.95,
+      "handicap_text": "一球",
+      "handicap_ref": -1.0,
+      "away_water": 0.8
+     },
+     "init": {
+      "home_water": 1.1,
+      "handicap_text": "一球",
+      "handicap_ref": -1.0,
+      "away_water": 0.67
+     },
+     "live_time": "12-30 10:14",
+     "init_time": "12-21 21:39"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.99,
+      "handicap_text": "一球 升",
+      "handicap_ref": -1.0,
+      "away_water": 0.9
+     },
+     "init": {
+      "home_water": 0.89,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 0.99
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 09:36"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 1.0,
+      "handicap_text": "一球",
+      "handicap_ref": -1.0,
+      "away_water": 0.87
+     },
+     "init": {
+      "home_water": 1.03,
+      "handicap_text": "一球",
+      "handicap_ref": -1.0,
+      "away_water": 0.78
+     },
+     "live_time": "12-30 11:56",
+     "init_time": "12-24 19:03"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.91,
+      "handicap_text": "一球",
+      "handicap_ref": -1.0,
+      "away_water": 0.91
+     },
+     "init": {
+      "home_water": 1.2,
+      "handicap_text": "一球",
+      "handicap_ref": -1.0,
+      "away_water": 0.65
+     },
+     "live_time": "12-30 09:43",
+     "init_time": "12-20 01:12"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.94,
+      "handicap_text": "一球 升",
+      "handicap_ref": -1.0,
+      "away_water": 0.85
+     },
+     "init": {
+      "home_water": 0.97,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 0.83
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-20 02:22"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 1.05,
+      "handicap_text": "一球 升",
+      "handicap_ref": -1.0,
+      "away_water": 0.87
+     },
+     "init": {
+      "home_water": 0.83,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 0.99
+     },
+     "live_time": "12-30 11:22",
+     "init_time": "12-21 04:09"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.99,
+      "handicap_text": "一球 升",
+      "handicap_ref": -1.0,
+      "away_water": 0.91
+     },
+     "init": {
+      "home_water": 0.85,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 1.05
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-21 21:44"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 1.03,
+      "handicap_text": "一球 升",
+      "handicap_ref": -1.0,
+      "away_water": 0.87
+     },
+     "init": {
+      "home_water": 0.91,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 0.97
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 05:12"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.85,
+      "handicap_text": "一球",
+      "handicap_ref": -1.0,
+      "away_water": 0.91
+     },
+     "init": {
+      "home_water": 0.87,
+      "handicap_text": "一球",
+      "handicap_ref": -1.0,
+      "away_water": 0.89
+     },
+     "live_time": "12-30 09:35",
+     "init_time": "12-28 19:30"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.98,
+      "handicap_text": "一球 升",
+      "handicap_ref": -1.0,
+      "away_water": 0.92
+     },
+     "init": {
+      "home_water": 0.91,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 0.97
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-21 05:20"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.93,
+      "handicap_text": "一球 升",
+      "handicap_ref": -1.0,
+      "away_water": 0.85
+     },
+     "init": {
+      "home_water": 0.89,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 0.87
+     },
+     "live_time": "12-30 11:58",
+     "init_time": "12-20 01:00"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:03:44",
+     "live": {
+      "home_water": 0.97,
+      "handicap_text": "一球 升",
+      "handicap_ref": -1.0,
+      "away_water": 0.93
+     },
+     "init": {
+      "home_water": 0.98,
+      "handicap_text": "半球/一球",
+      "handicap_ref": -0.75,
+      "away_water": 0.9
+     },
+     "live_time": "12-30 11:42",
+     "init_time": "12-20 03:43"
+    }
+   ],
+   "daxiao": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.6,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.25
+     },
+     "init": {
+      "over_water": 0.73,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "live_time": "12-28 02:58",
+     "init_time": "12-20 01:58"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.8,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.92,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.88
+     },
+     "live_time": "12-30 11:00",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.61,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.15
+     },
+     "init": {
+      "over_water": 0.7,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "live_time": "12-30 10:17",
+     "init_time": "12-27 06:09"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "2.5/3↑",
+      "line": 2.75,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.85,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "live_time": "12-30 02:25",
+     "init_time": "12-20 02:15"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.63,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.25
+     },
+     "init": {
+      "over_water": 0.75,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "live_time": "12-30 09:41",
+     "init_time": "12-21 21:31"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.03
+     },
+     "init": {
+      "over_water": 1.0,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.86
+     },
+     "live_time": "12-28 02:26",
+     "init_time": "12-21 09:36"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.01
+     },
+     "init": {
+      "over_water": 0.93,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.89
+     },
+     "live_time": "12-30 11:56",
+     "init_time": "12-24 19:03"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.81,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.97,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.83
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-20 02:22"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 1.07,
+      "line_text": "3↑",
+      "line": 3.0,
+      "under_water": 0.8
+     },
+     "init": {
+      "over_water": 0.87,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.08
+     },
+     "live_time": "12-30 09:40",
+     "init_time": "12-18 19:40"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.86,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.04
+     },
+     "init": {
+      "over_water": 0.95,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.83
+     },
+     "live_time": "12-30 11:22",
+     "init_time": "12-21 04:09"
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.87,
+      "line_text": "2.5/3↑",
+      "line": 2.75,
+      "under_water": 0.98
+     },
+     "init": {
+      "over_water": 0.78,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.97
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-20 00:56"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.87,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.01
+     },
+     "init": {
+      "over_water": 1.03,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.85
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-22 00:05"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.82,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.06
+     },
+     "init": {
+      "over_water": 1.02,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.84
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 05:12"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.8,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.9
+     },
+     "init": {
+      "over_water": 0.8,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.9
+     },
+     "live_time": "12-28 19:30",
+     "init_time": "12-28 19:30"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.87,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.01
+     },
+     "init": {
+      "over_water": 1.02,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.84
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-21 05:20"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.82,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.97
+     },
+     "init": {
+      "over_water": 0.96,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.81
+     },
+     "live_time": "12-30 11:24",
+     "init_time": "12-20 01:01"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:03:23",
+     "live": {
+      "over_water": 0.87,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.01
+     },
+     "init": {
+      "over_water": 1.01,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.85
+     },
+     "live_time": "12-30 12:03",
+     "init_time": "12-20 03:43"
+    }
+   ],
+   "urls": {
+    "ouzhi": "https://odds.500.com/fenxi/ouzhi-1420614.shtml",
+    "yazhi": "https://odds.500.com/fenxi/yazhi-1420614.shtml",
+    "daxiao": "https://odds.500.com/fenxi/daxiao-1420614.shtml"
+   }
+  },
+  "周三003": {
+   "fid": "1420693",
+   "titles": {
+    "ouzhi": "考文垂VS布伦特福德(2026/2027英超)-百家欧指-500彩票网",
+    "yazhi": "考文垂VS布伦特福德(2026/2027英超)-亚指对比-500彩票网",
+    "daxiao": "考文垂VS布伦特福德(2026/2027英超)-大小对比-500彩票网"
+   },
+   "ouzhi": [
+    {
+     "cid": "1",
+     "name": "官*",
+     "data_time": "2026-12-30 11:02:38",
+     "init": [
+      4.1,
+      3.75,
+      1.59
+     ],
+     "live": [
+      4.35,
+      3.85,
+      1.54
+     ]
+    },
+    {
+     "cid": "293",
+     "name": "威***",
+     "data_time": "2026-12-29 18:00:58",
+     "init": [
+      4.0,
+      3.8,
+      1.8
+     ],
+     "live": [
+      4.2,
+      3.9,
+      1.73
+     ]
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "data_time": "2026-12-30 06:52:46",
+     "init": [
+      3.52,
+      3.55,
+      1.83
+     ],
+     "live": [
+      3.83,
+      3.83,
+      1.7
+     ]
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "data_time": "2026-12-30 10:09:09",
+     "init": [
+      3.8,
+      3.8,
+      1.85
+     ],
+     "live": [
+      4.5,
+      4.0,
+      1.65
+     ]
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "data_time": "2026-12-30 10:07:22",
+     "init": [
+      4.1,
+      3.8,
+      1.75
+     ],
+     "live": [
+      4.5,
+      4.1,
+      1.7
+     ]
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "data_time": "2026-12-30 10:09:40",
+     "init": [
+      3.9,
+      3.9,
+      1.85
+     ],
+     "live": [
+      4.4,
+      4.0,
+      1.75
+     ]
+    },
+    {
+     "cid": "8",
+     "name": "S***",
+     "data_time": "2026-12-30 00:30:45",
+     "init": [
+      3.75,
+      3.75,
+      1.8
+     ],
+     "live": [
+      4.25,
+      4.0,
+      1.72
+     ]
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "data_time": "2026-12-30 11:56:16",
+     "init": [
+      3.85,
+      4.1,
+      1.86
+     ],
+     "live": [
+      4.6,
+      4.15,
+      1.71
+     ]
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "data_time": "2026-12-30 10:20:42",
+     "init": [
+      3.7,
+      3.7,
+      1.84
+     ],
+     "live": [
+      4.3,
+      3.9,
+      1.74
+     ]
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "data_time": "2026-12-30 10:14:54",
+     "init": [
+      3.75,
+      3.8,
+      1.83
+     ],
+     "live": [
+      4.4,
+      4.0,
+      1.67
+     ]
+    },
+    {
+     "cid": "12",
+     "name": "O*****",
+     "data_time": "2026-12-30 10:18:26",
+     "init": [
+      3.8,
+      3.8,
+      1.83
+     ],
+     "live": [
+      4.4,
+      4.0,
+      1.68
+     ]
+    },
+    {
+     "cid": "11",
+     "name": "B***",
+     "data_time": "2026-12-30 10:08:44",
+     "init": [
+      3.8,
+      3.9,
+      1.85
+     ],
+     "live": [
+      4.5,
+      4.0,
+      1.7
+     ]
+    },
+    {
+     "cid": "13",
+     "name": "G**********",
+     "data_time": "2026-12-30 10:18:16",
+     "init": [
+      3.8,
+      3.9,
+      1.85
+     ],
+     "live": [
+      4.5,
+      4.0,
+      1.7
+     ]
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "data_time": "2026-12-30 08:18:58",
+     "init": [
+      3.83,
+      4.08,
+      1.84
+     ],
+     "live": [
+      4.52,
+      4.26,
+      1.74
+     ]
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "data_time": "2026-12-30 12:01:10",
+     "init": [
+      4.2,
+      3.9,
+      1.77
+     ],
+     "live": [
+      4.5,
+      3.75,
+      1.74
+     ]
+    },
+    {
+     "cid": "14",
+     "name": "C****",
+     "data_time": "2026-12-30 10:19:21",
+     "init": [
+      3.9,
+      3.9,
+      1.85
+     ],
+     "live": [
+      4.5,
+      4.0,
+      1.65
+     ]
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "data_time": "2026-12-30 10:47:47",
+     "init": [
+      3.45,
+      3.51,
+      1.9
+     ],
+     "live": [
+      4.02,
+      3.67,
+      1.72
+     ]
+    },
+    {
+     "cid": "291",
+     "name": "U***********",
+     "data_time": "2026-12-30 01:01:17",
+     "init": [
+      3.85,
+      4.0,
+      1.85
+     ],
+     "live": [
+      4.3,
+      4.2,
+      1.73
+     ]
+    },
+    {
+     "cid": "275",
+     "name": "S****************",
+     "data_time": "2026-12-30 10:09:49",
+     "init": [
+      3.9,
+      3.9,
+      1.85
+     ],
+     "live": [
+      4.6,
+      4.1,
+      1.71
+     ]
+    },
+    {
+     "cid": "127",
+     "name": "I**********",
+     "data_time": "2026-12-24 14:56:27",
+     "init": [
+      3.6,
+      3.7,
+      1.88
+     ],
+     "live": [
+      3.65,
+      3.75,
+      1.86
+     ]
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "data_time": "2026-12-30 12:00:41",
+     "init": [
+      3.6,
+      3.7,
+      1.88
+     ],
+     "live": [
+      4.5,
+      4.05,
+      1.72
+     ]
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "data_time": "2026-12-28 19:30:39",
+     "init": [
+      4.3,
+      3.9,
+      1.56
+     ],
+     "live": [
+      4.3,
+      3.9,
+      1.56
+     ]
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "data_time": "2026-12-30 10:05:47",
+     "init": [
+      3.6,
+      3.7,
+      1.88
+     ],
+     "live": [
+      4.65,
+      4.05,
+      1.7
+     ]
+    },
+    {
+     "cid": "15",
+     "name": "E******",
+     "data_time": "2026-12-30 08:06:06",
+     "init": [
+      3.85,
+      3.9,
+      1.83
+     ],
+     "live": [
+      4.3,
+      4.0,
+      1.72
+     ]
+    },
+    {
+     "cid": "1487",
+     "name": "8*******",
+     "data_time": "2026-12-29 16:12:38",
+     "init": [
+      3.9,
+      3.8,
+      1.75
+     ],
+     "live": [
+      4.2,
+      3.9,
+      1.72
+     ]
+    },
+    {
+     "cid": "1488",
+     "name": "大**",
+     "data_time": "2026-12-30 10:06:38",
+     "init": [
+      3.9,
+      3.95,
+      1.89
+     ],
+     "live": [
+      4.5,
+      4.1,
+      1.74
+     ]
+    },
+    {
+     "cid": "18",
+     "name": "必*",
+     "data_time": "2026-12-30 00:30:08",
+     "init": [
+      3.0,
+      3.05,
+      1.84
+     ],
+     "live": [
+      4.4,
+      4.1,
+      1.75
+     ]
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "data_time": "2026-12-30 08:19:55",
+     "init": [
+      4.2,
+      3.8,
+      1.76
+     ],
+     "live": [
+      4.4,
+      4.0,
+      1.73
+     ]
+    },
+    {
+     "cid": "1259",
+     "name": "1****",
+     "data_time": "2026-12-29 15:54:11",
+     "init": [
+      4.55,
+      4.03,
+      1.83
+     ],
+     "live": [
+      4.62,
+      4.26,
+      1.77
+     ]
+    },
+    {
+     "cid": "103",
+     "name": "E*****",
+     "data_time": "2026-12-30 10:56:39",
+     "init": [
+      3.75,
+      3.9,
+      1.85
+     ],
+     "live": [
+      4.4,
+      4.1,
+      1.75
+     ]
+    }
+   ],
+   "yazhi": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.75,
+      "handicap_text": "受半球/一球 降",
+      "handicap_ref": 0.75,
+      "away_water": 0.83
+     },
+     "init": {
+      "home_water": 1.0,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.73
+     },
+     "live_time": "12-30 10:14",
+     "init_time": "12-20 04:41"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.92,
+      "handicap_text": "受半球/一球 降",
+      "handicap_ref": 0.75,
+      "away_water": 0.92
+     },
+     "init": {
+      "home_water": 1.01,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.83
+     },
+     "live_time": "12-30 04:57",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.95,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.75
+     },
+     "init": {
+      "home_water": 0.91,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.8
+     },
+     "live_time": "12-28 07:03",
+     "init_time": "12-27 17:42"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.98,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.88
+     },
+     "init": {
+      "home_water": 0.85,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 1.0
+     },
+     "live_time": "12-30 11:49",
+     "init_time": "12-20 02:13"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.1,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.75
+     },
+     "init": {
+      "home_water": 0.95,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.85
+     },
+     "live_time": "12-30 10:14",
+     "init_time": "12-21 21:39"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.97,
+      "handicap_text": "受半球/一球 降",
+      "handicap_ref": 0.75,
+      "away_water": 0.92
+     },
+     "init": {
+      "home_water": 1.02,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.86
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 09:34"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.95,
+      "handicap_text": "受半球/一球 降",
+      "handicap_ref": 0.75,
+      "away_water": 0.91
+     },
+     "init": {
+      "home_water": 1.01,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.83
+     },
+     "live_time": "12-30 10:47",
+     "init_time": "12-24 19:04"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.91,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.88
+     },
+     "init": {
+      "home_water": 0.82,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.98
+     },
+     "live_time": "12-30 10:48",
+     "init_time": "12-20 02:36"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.97,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.97
+     },
+     "init": {
+      "home_water": 0.93,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 1.01
+     },
+     "live_time": "12-29 15:55",
+     "init_time": "12-20 01:43"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.98,
+      "handicap_text": "受半球/一球 降",
+      "handicap_ref": 0.75,
+      "away_water": 0.93
+     },
+     "init": {
+      "home_water": 1.0,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.83
+     },
+     "live_time": "12-30 06:53",
+     "init_time": "12-21 04:13"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.96,
+      "handicap_text": "受半球/一球 降",
+      "handicap_ref": 0.75,
+      "away_water": 0.94
+     },
+     "init": {
+      "home_water": 1.0,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.9
+     },
+     "live_time": "12-30 10:47",
+     "init_time": "12-21 21:18"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.98,
+      "handicap_text": "受半球/一球 降",
+      "handicap_ref": 0.75,
+      "away_water": 0.94
+     },
+     "init": {
+      "home_water": 1.02,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.86
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-21 05:12"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.95,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.82
+     },
+     "init": {
+      "home_water": 0.95,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.82
+     },
+     "live_time": "12-28 19:31",
+     "init_time": "12-28 19:31"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.98,
+      "handicap_text": "受半球/一球 降",
+      "handicap_ref": 0.75,
+      "away_water": 0.92
+     },
+     "init": {
+      "home_water": 1.02,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.86
+     },
+     "live_time": "12-30 12:01",
+     "init_time": "12-21 05:20"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.91,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.87
+     },
+     "init": {
+      "home_water": 0.81,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.96
+     },
+     "live_time": "12-30 10:47",
+     "init_time": "12-20 01:05"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.96,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.94
+     },
+     "init": {
+      "home_water": 0.86,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 1.02
+     },
+     "live_time": "12-30 12:03",
+     "init_time": "12-20 08:38"
+    }
+   ],
+   "daxiao": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.57,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.3
+     },
+     "init": {
+      "over_water": 1.3,
+      "line_text": "3.5",
+      "line": 3.5,
+      "under_water": 0.57
+     },
+     "live_time": "12-26 20:15",
+     "init_time": "12-20 01:58"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.96,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.84
+     },
+     "init": {
+      "over_water": 0.95,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.85
+     },
+     "live_time": "12-30 02:12",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.57,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.3
+     },
+     "init": {
+      "over_water": 0.57,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.3
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-27 06:09"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.98,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.88
+     },
+     "init": {
+      "over_water": 0.95,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.9
+     },
+     "live_time": "12-30 11:28",
+     "init_time": "12-20 02:13"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.57,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.35
+     },
+     "init": {
+      "over_water": 0.57,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.35
+     },
+     "live_time": "12-21 21:31",
+     "init_time": "12-21 21:31"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 1.0,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.88
+     },
+     "init": {
+      "over_water": 1.0,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.86
+     },
+     "live_time": "12-27 23:59",
+     "init_time": "12-21 09:34"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.98,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.87
+     },
+     "init": {
+      "over_water": 0.97,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.86
+     },
+     "live_time": "12-30 02:28",
+     "init_time": "12-24 19:04"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.95,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.84
+     },
+     "init": {
+      "over_water": 0.92,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.87
+     },
+     "live_time": "12-30 11:19",
+     "init_time": "12-20 02:36"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.99,
+      "line_text": "3↓",
+      "line": 3.0,
+      "under_water": 0.86
+     },
+     "init": {
+      "over_water": 1.22,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.77
+     },
+     "live_time": "12-29 15:55",
+     "init_time": "12-20 01:43"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 1.0,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.89
+     },
+     "init": {
+      "over_water": 0.96,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.85
+     },
+     "live_time": "12-30 03:40",
+     "init_time": "12-21 04:13"
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.97,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.88
+     },
+     "init": {
+      "over_water": 0.87,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.87
+     },
+     "live_time": "12-30 03:33",
+     "init_time": "12-20 00:57"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 1.02,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.86
+     },
+     "init": {
+      "over_water": 1.0,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.88
+     },
+     "live_time": "12-30 07:33",
+     "init_time": "12-21 21:18"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 1.01,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.89
+     },
+     "init": {
+      "over_water": 1.0,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.86
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-21 05:12"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 1.08,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.66
+     },
+     "init": {
+      "over_water": 1.08,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.66
+     },
+     "live_time": "12-28 19:30",
+     "init_time": "12-28 19:30"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.99,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.89
+     },
+     "init": {
+      "over_water": 1.0,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.86
+     },
+     "live_time": "12-30 12:01",
+     "init_time": "12-21 05:20"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.95,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.84
+     },
+     "init": {
+      "over_water": 0.89,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.87
+     },
+     "live_time": "12-30 11:19",
+     "init_time": "12-20 01:05"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "over_water": 0.99,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.89
+     },
+     "init": {
+      "over_water": 0.92,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.94
+     },
+     "live_time": "12-30 11:45",
+     "init_time": "12-20 08:38"
+    }
+   ],
+   "urls": {
+    "ouzhi": "https://odds.500.com/fenxi/ouzhi-1420693.shtml",
+    "yazhi": "https://odds.500.com/fenxi/yazhi-1420693.shtml",
+    "daxiao": "https://odds.500.com/fenxi/daxiao-1420693.shtml"
+   }
+  },
+  "周三004": {
+   "fid": "1420600",
+   "titles": {
+    "ouzhi": "水晶宫VS伯恩茅斯(2026/2027英超)-百家欧指-500彩票网",
+    "yazhi": "水晶宫VS伯恩茅斯(2026/2027英超)-亚指对比-500彩票网",
+    "daxiao": "水晶宫VS伯恩茅斯(2026/2027英超)-大小对比-500彩票网"
+   },
+   "ouzhi": [
+    {
+     "cid": "1",
+     "name": "官*",
+     "data_time": "2026-12-29 09:58:04",
+     "init": [
+      3.5,
+      3.45,
+      1.78
+     ],
+     "live": [
+      3.5,
+      3.45,
+      1.78
+     ]
+    },
+    {
+     "cid": "293",
+     "name": "威***",
+     "data_time": "2026-12-30 08:44:11",
+     "init": [
+      3.3,
+      3.5,
+      2.05
+     ],
+     "live": [
+      3.5,
+      3.6,
+      1.95
+     ]
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "data_time": "2026-12-30 02:29:15",
+     "init": [
+      3.11,
+      3.6,
+      1.95
+     ],
+     "live": [
+      3.08,
+      3.58,
+      1.97
+     ]
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "data_time": "2026-12-30 10:07:39",
+     "init": [
+      3.5,
+      3.75,
+      1.95
+     ],
+     "live": [
+      3.6,
+      3.6,
+      1.95
+     ]
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "data_time": "2026-12-30 11:19:37",
+     "init": [
+      3.4,
+      3.6,
+      2.0
+     ],
+     "live": [
+      3.7,
+      3.75,
+      1.95
+     ]
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "data_time": "2026-12-30 11:26:53",
+     "init": [
+      3.6,
+      3.8,
+      1.97
+     ],
+     "live": [
+      3.7,
+      3.5,
+      2.0
+     ]
+    },
+    {
+     "cid": "8",
+     "name": "S***",
+     "data_time": "2026-12-30 05:01:26",
+     "init": [
+      3.5,
+      3.75,
+      1.95
+     ],
+     "live": [
+      3.6,
+      3.6,
+      2.0
+     ]
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "data_time": "2026-12-30 04:19:36",
+     "init": [
+      3.35,
+      3.85,
+      2.08
+     ],
+     "live": [
+      3.6,
+      3.8,
+      2.0
+     ]
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "data_time": "2026-12-30 04:59:21",
+     "init": [
+      3.5,
+      3.5,
+      1.93
+     ],
+     "live": [
+      3.5,
+      3.6,
+      1.98
+     ]
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "data_time": "2026-12-30 11:33:09",
+     "init": [
+      3.3,
+      3.6,
+      2.0
+     ],
+     "live": [
+      3.5,
+      3.7,
+      1.93
+     ]
+    },
+    {
+     "cid": "12",
+     "name": "O*****",
+     "data_time": "2026-12-30 10:17:28",
+     "init": [
+      3.4,
+      3.7,
+      1.95
+     ],
+     "live": [
+      3.6,
+      3.6,
+      1.93
+     ]
+    },
+    {
+     "cid": "11",
+     "name": "B***",
+     "data_time": "2026-12-30 10:08:11",
+     "init": [
+      3.5,
+      3.8,
+      1.98
+     ],
+     "live": [
+      3.6,
+      3.7,
+      1.95
+     ]
+    },
+    {
+     "cid": "13",
+     "name": "G**********",
+     "data_time": "2026-12-30 10:17:05",
+     "init": [
+      3.5,
+      3.8,
+      1.98
+     ],
+     "live": [
+      3.6,
+      3.7,
+      1.95
+     ]
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "data_time": "2026-12-30 10:59:44",
+     "init": [
+      3.18,
+      3.59,
+      2.15
+     ],
+     "live": [
+      3.8,
+      3.79,
+      1.98
+     ]
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "data_time": "2026-12-30 11:25:58",
+     "init": [
+      3.45,
+      3.65,
+      2.02
+     ],
+     "live": [
+      3.65,
+      3.45,
+      1.95
+     ]
+    },
+    {
+     "cid": "14",
+     "name": "C****",
+     "data_time": "2026-12-30 10:09:39",
+     "init": [
+      3.5,
+      3.8,
+      1.95
+     ],
+     "live": [
+      3.6,
+      3.7,
+      1.95
+     ]
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "data_time": "2026-12-30 11:55:34",
+     "init": [
+      3.4,
+      3.41,
+      1.95
+     ],
+     "live": [
+      3.22,
+      3.33,
+      2.03
+     ]
+    },
+    {
+     "cid": "291",
+     "name": "U***********",
+     "data_time": "2026-12-30 01:29:41",
+     "init": [
+      3.65,
+      3.85,
+      2.0
+     ],
+     "live": [
+      3.7,
+      3.75,
+      1.94
+     ]
+    },
+    {
+     "cid": "275",
+     "name": "S****************",
+     "data_time": "2026-12-30 10:09:12",
+     "init": [
+      3.5,
+      3.8,
+      1.98
+     ],
+     "live": [
+      3.7,
+      3.7,
+      1.98
+     ]
+    },
+    {
+     "cid": "127",
+     "name": "I**********",
+     "data_time": "2026-12-24 14:56:06",
+     "init": [
+      3.1,
+      3.6,
+      2.09
+     ],
+     "live": [
+      3.25,
+      3.7,
+      1.99
+     ]
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "data_time": "2026-12-30 12:01:24",
+     "init": [
+      3.1,
+      3.6,
+      2.09
+     ],
+     "live": [
+      3.6,
+      3.7,
+      2.0
+     ]
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "data_time": "2026-12-29 14:59:10",
+     "init": [
+      3.05,
+      3.4,
+      1.98
+     ],
+     "live": [
+      3.2,
+      3.4,
+      1.92
+     ]
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "data_time": "2026-12-30 11:55:09",
+     "init": [
+      3.1,
+      3.6,
+      2.09
+     ],
+     "live": [
+      3.6,
+      3.7,
+      1.99
+     ]
+    },
+    {
+     "cid": "15",
+     "name": "E******",
+     "data_time": "2026-12-30 07:22:50",
+     "init": [
+      3.5,
+      3.75,
+      1.95
+     ],
+     "live": [
+      3.6,
+      3.6,
+      1.98
+     ]
+    },
+    {
+     "cid": "1487",
+     "name": "8*******",
+     "data_time": "2026-12-30 03:42:23",
+     "init": [
+      3.4,
+      3.5,
+      2.0
+     ],
+     "live": [
+      3.5,
+      3.6,
+      1.95
+     ]
+    },
+    {
+     "cid": "1488",
+     "name": "大**",
+     "data_time": "2026-12-30 11:26:35",
+     "init": [
+      3.6,
+      3.8,
+      2.0
+     ],
+     "live": [
+      3.75,
+      3.8,
+      1.97
+     ]
+    },
+    {
+     "cid": "18",
+     "name": "必*",
+     "data_time": "2026-12-30 06:41:12",
+     "init": [
+      3.3,
+      2.84,
+      2.02
+     ],
+     "live": [
+      3.7,
+      3.7,
+      1.95
+     ]
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "data_time": "2026-12-30 06:18:49",
+     "init": [
+      3.4,
+      3.5,
+      2.05
+     ],
+     "live": [
+      3.6,
+      3.7,
+      1.95
+     ]
+    },
+    {
+     "cid": "1259",
+     "name": "1****",
+     "data_time": "2026-12-30 02:34:29",
+     "init": [
+      3.61,
+      3.81,
+      2.1
+     ],
+     "live": [
+      3.84,
+      3.9,
+      2.01
+     ]
+    },
+    {
+     "cid": "103",
+     "name": "E*****",
+     "data_time": "2026-12-30 11:26:09",
+     "init": [
+      3.5,
+      3.7,
+      1.98
+     ],
+     "live": [
+      3.6,
+      3.7,
+      1.98
+     ]
+    }
+   ],
+   "yazhi": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.73,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.0
+     },
+     "init": {
+      "home_water": 0.73,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.0
+     },
+     "live_time": "12-28 12:49",
+     "init_time": "12-20 04:41"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.88,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.96
+     },
+     "init": {
+      "home_water": 0.89,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.95
+     },
+     "live_time": "12-30 02:30",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.8,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.91
+     },
+     "init": {
+      "home_water": 0.8,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.91
+     },
+     "live_time": "12-27 17:43",
+     "init_time": "12-27 17:43"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.88,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.98
+     },
+     "init": {
+      "home_water": 0.8,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.05
+     },
+     "live_time": "12-30 11:05",
+     "init_time": "12-20 02:14"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.8,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.0
+     },
+     "init": {
+      "home_water": 0.83,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.97
+     },
+     "live_time": "12-30 11:33",
+     "init_time": "12-21 21:39"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.88,
+      "handicap_text": "受半球 降",
+      "handicap_ref": 0.5,
+      "away_water": 1.01
+     },
+     "init": {
+      "home_water": 1.06,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.82
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 09:31"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.88,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.99
+     },
+     "init": {
+      "home_water": 0.89,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.95
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-24 19:03"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 1.24,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.76
+     },
+     "init": {
+      "home_water": 1.12,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.84
+     },
+     "live_time": "12-30 02:35",
+     "init_time": "12-20 01:43"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.84,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.95
+     },
+     "init": {
+      "home_water": 0.77,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.03
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-20 01:52"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.92,
+      "handicap_text": "受半球 降",
+      "handicap_ref": 0.5,
+      "away_water": 0.99
+     },
+     "init": {
+      "home_water": 0.93,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.88
+     },
+     "live_time": "12-30 11:00",
+     "init_time": "12-21 04:09"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.87,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.03
+     },
+     "init": {
+      "home_water": 0.95,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.95
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-21 21:20"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.92,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.0
+     },
+     "init": {
+      "home_water": 0.81,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.07
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-21 05:12"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 1.02,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.76
+     },
+     "init": {
+      "home_water": 0.97,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.8
+     },
+     "live_time": "12-29 14:59",
+     "init_time": "12-28 19:31"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.92,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.98
+     },
+     "init": {
+      "home_water": 0.81,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.07
+     },
+     "live_time": "12-30 12:01",
+     "init_time": "12-21 05:20"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.85,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.93
+     },
+     "init": {
+      "home_water": 0.76,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.01
+     },
+     "live_time": "12-30 11:43",
+     "init_time": "12-20 01:05"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:50",
+     "live": {
+      "home_water": 0.91,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.99
+     },
+     "init": {
+      "home_water": 0.82,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.06
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-20 08:34"
+    }
+   ],
+   "daxiao": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.67,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.1
+     },
+     "init": {
+      "over_water": 0.67,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.1
+     },
+     "live_time": "12-30 10:16",
+     "init_time": "12-20 01:58"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.84,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.96
+     },
+     "init": {
+      "over_water": 0.82,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.98
+     },
+     "live_time": "12-30 02:30",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.65,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.15
+     },
+     "init": {
+      "over_water": 0.61,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.15
+     },
+     "live_time": "12-30 02:34",
+     "init_time": "12-27 06:09"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.88,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.98
+     },
+     "init": {
+      "over_water": 0.93,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.93
+     },
+     "live_time": "12-30 08:11",
+     "init_time": "12-20 02:14"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.65,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.2
+     },
+     "init": {
+      "over_water": 0.63,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.2
+     },
+     "live_time": "12-30 07:48",
+     "init_time": "12-21 21:31"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.88,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.86,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.0
+     },
+     "live_time": "12-30 02:14",
+     "init_time": "12-21 09:31"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.88,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.97
+     },
+     "init": {
+      "over_water": 0.84,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.99
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-24 19:03"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.94
+     },
+     "init": {
+      "over_water": 0.91,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.88
+     },
+     "live_time": "12-30 11:17",
+     "init_time": "12-20 01:52"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.92,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.02
+     },
+     "init": {
+      "over_water": 0.98,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.96
+     },
+     "live_time": "12-30 02:35",
+     "init_time": "12-20 01:43"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.9,
+      "line_text": "2.5/3↑",
+      "line": 2.75,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.8,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "live_time": "12-30 08:06",
+     "init_time": "12-21 04:09"
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.86,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.88,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.86
+     },
+     "live_time": "12-30 08:09",
+     "init_time": "12-20 00:57"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.89,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.88,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 1.0
+     },
+     "live_time": "12-30 11:54",
+     "init_time": "12-21 21:20"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.91,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.87,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.99
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-21 05:12"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.87,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.83
+     },
+     "init": {
+      "over_water": 0.87,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.83
+     },
+     "live_time": "12-28 19:30",
+     "init_time": "12-28 19:30"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.89,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.87,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.99
+     },
+     "live_time": "12-30 12:01",
+     "init_time": "12-21 05:20"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.84,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.95
+     },
+     "init": {
+      "over_water": 0.91,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.85
+     },
+     "live_time": "12-30 10:51",
+     "init_time": "12-20 01:05"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.9,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.98
+     },
+     "init": {
+      "over_water": 0.94,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.92
+     },
+     "live_time": "12-30 12:03",
+     "init_time": "12-20 08:34"
+    }
+   ],
+   "urls": {
+    "ouzhi": "https://odds.500.com/fenxi/ouzhi-1420600.shtml",
+    "yazhi": "https://odds.500.com/fenxi/yazhi-1420600.shtml",
+    "daxiao": "https://odds.500.com/fenxi/daxiao-1420600.shtml"
+   }
+  },
+  "周三005": {
+   "fid": "1420615",
+   "titles": {
+    "ouzhi": "纽卡斯尔联VS诺丁汉森林(2026/2027英超)-百家欧指-500彩票网",
+    "yazhi": "纽卡斯尔联VS诺丁汉森林(2026/2027英超)-亚指对比-500彩票网",
+    "daxiao": "纽卡斯尔联VS诺丁汉森林(2026/2027英超)-大小对比-500彩票网"
+   },
+   "ouzhi": [
+    {
+     "cid": "1",
+     "name": "官*",
+     "data_time": "2026-12-29 21:24:07",
+     "init": [
+      1.92,
+      3.25,
+      3.22
+     ],
+     "live": [
+      1.88,
+      3.3,
+      3.28
+     ]
+    },
+    {
+     "cid": "293",
+     "name": "威***",
+     "data_time": "2026-12-29 18:01:46",
+     "init": [
+      2.05,
+      3.5,
+      3.4
+     ],
+     "live": [
+      2.1,
+      3.4,
+      3.4
+     ]
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "data_time": "2026-12-30 10:14:19",
+     "init": [
+      2.06,
+      3.31,
+      3.07
+     ],
+     "live": [
+      2.05,
+      3.51,
+      2.95
+     ]
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "data_time": "2026-12-30 10:13:42",
+     "init": [
+      2.15,
+      3.5,
+      3.25
+     ],
+     "live": [
+      2.05,
+      3.4,
+      3.4
+     ]
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "data_time": "2026-12-30 10:27:48",
+     "init": [
+      2.05,
+      3.5,
+      3.3
+     ],
+     "live": [
+      2.05,
+      3.4,
+      3.5
+     ]
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "data_time": "2026-12-30 02:37:57",
+     "init": [
+      2.1,
+      3.6,
+      3.3
+     ],
+     "live": [
+      2.1,
+      3.45,
+      3.45
+     ]
+    },
+    {
+     "cid": "8",
+     "name": "S***",
+     "data_time": "2026-12-30 03:42:40",
+     "init": [
+      2.15,
+      3.5,
+      3.2
+     ],
+     "live": [
+      2.1,
+      3.6,
+      3.4
+     ]
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "data_time": "2026-12-30 05:26:11",
+     "init": [
+      2.12,
+      3.7,
+      3.3
+     ],
+     "live": [
+      2.08,
+      3.55,
+      3.6
+     ]
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "data_time": "2026-12-30 03:46:56",
+     "init": [
+      2.08,
+      3.4,
+      3.2
+     ],
+     "live": [
+      2.08,
+      3.4,
+      3.3
+     ]
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "data_time": "2026-12-30 10:51:49",
+     "init": [
+      2.0,
+      3.6,
+      3.3
+     ],
+     "live": [
+      2.05,
+      3.5,
+      3.3
+     ]
+    },
+    {
+     "cid": "12",
+     "name": "O*****",
+     "data_time": "2026-12-30 06:02:13",
+     "init": [
+      2.1,
+      3.5,
+      3.1
+     ],
+     "live": [
+      2.05,
+      3.4,
+      3.4
+     ]
+    },
+    {
+     "cid": "11",
+     "name": "B***",
+     "data_time": "2026-12-28 02:45:34",
+     "init": [
+      2.15,
+      3.5,
+      3.25
+     ],
+     "live": [
+      2.1,
+      3.5,
+      3.4
+     ]
+    },
+    {
+     "cid": "13",
+     "name": "G**********",
+     "data_time": "2026-12-28 04:25:23",
+     "init": [
+      2.15,
+      3.6,
+      3.2
+     ],
+     "live": [
+      2.1,
+      3.5,
+      3.4
+     ]
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "data_time": "2026-12-30 09:24:41",
+     "init": [
+      2.19,
+      3.46,
+      3.2
+     ],
+     "live": [
+      2.14,
+      3.6,
+      3.5
+     ]
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "data_time": "2026-12-30 12:02:49",
+     "init": [
+      2.05,
+      3.6,
+      3.4
+     ],
+     "live": [
+      2.09,
+      3.25,
+      3.45
+     ]
+    },
+    {
+     "cid": "14",
+     "name": "C****",
+     "data_time": "2026-12-30 05:57:39",
+     "init": [
+      2.15,
+      3.5,
+      3.25
+     ],
+     "live": [
+      2.1,
+      3.5,
+      3.4
+     ]
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "data_time": "2026-12-30 11:35:16",
+     "init": [
+      2.08,
+      3.33,
+      3.12
+     ],
+     "live": [
+      2.06,
+      3.25,
+      3.24
+     ]
+    },
+    {
+     "cid": "291",
+     "name": "U***********",
+     "data_time": "2026-12-30 08:16:56",
+     "init": [
+      2.12,
+      3.7,
+      3.4
+     ],
+     "live": [
+      2.04,
+      3.55,
+      3.55
+     ]
+    },
+    {
+     "cid": "275",
+     "name": "S****************",
+     "data_time": "2026-12-30 05:57:24",
+     "init": [
+      2.15,
+      3.5,
+      3.3
+     ],
+     "live": [
+      2.1,
+      3.5,
+      3.5
+     ]
+    },
+    {
+     "cid": "127",
+     "name": "I**********",
+     "data_time": "2026-12-29 10:50:41",
+     "init": [
+      2.08,
+      3.5,
+      3.05
+     ],
+     "live": [
+      2.08,
+      3.5,
+      3.2
+     ]
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "data_time": "2026-12-30 12:01:56",
+     "init": [
+      2.08,
+      3.5,
+      3.05
+     ],
+     "live": [
+      2.08,
+      3.55,
+      3.5
+     ]
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "data_time": "2026-12-28 19:30:16",
+     "init": [
+      1.9,
+      3.4,
+      3.25
+     ],
+     "live": [
+      1.9,
+      3.4,
+      3.25
+     ]
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "data_time": "2026-12-30 12:03:53",
+     "init": [
+      2.08,
+      3.5,
+      3.05
+     ],
+     "live": [
+      2.11,
+      3.5,
+      3.4
+     ]
+    },
+    {
+     "cid": "15",
+     "name": "E******",
+     "data_time": "2026-12-30 03:58:46",
+     "init": [
+      2.15,
+      3.5,
+      3.2
+     ],
+     "live": [
+      2.05,
+      3.55,
+      3.35
+     ]
+    },
+    {
+     "cid": "1487",
+     "name": "8*******",
+     "data_time": "2026-12-29 08:55:40",
+     "init": [
+      2.15,
+      3.4,
+      3.2
+     ],
+     "live": [
+      2.05,
+      3.4,
+      3.3
+     ]
+    },
+    {
+     "cid": "1488",
+     "name": "大**",
+     "data_time": "2026-12-30 06:02:18",
+     "init": [
+      2.14,
+      3.65,
+      3.35
+     ],
+     "live": [
+      2.12,
+      3.55,
+      3.5
+     ]
+    },
+    {
+     "cid": "18",
+     "name": "必*",
+     "data_time": "2026-12-30 03:42:33",
+     "init": [
+      2.08,
+      2.72,
+      3.2
+     ],
+     "live": [
+      2.1,
+      3.6,
+      3.4
+     ]
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "data_time": "2026-12-30 10:16:42",
+     "init": [
+      2.1,
+      3.45,
+      3.35
+     ],
+     "live": [
+      2.1,
+      3.45,
+      3.45
+     ]
+    },
+    {
+     "cid": "1259",
+     "name": "1****",
+     "data_time": "2026-12-29 08:48:45",
+     "init": [
+      2.17,
+      3.72,
+      3.51
+     ],
+     "live": [
+      2.17,
+      3.64,
+      3.58
+     ]
+    },
+    {
+     "cid": "103",
+     "name": "E*****",
+     "data_time": "2026-12-30 10:17:47",
+     "init": [
+      2.12,
+      3.55,
+      3.25
+     ],
+     "live": [
+      2.1,
+      3.5,
+      3.45
+     ]
+    }
+   ],
+   "yazhi": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.73,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 0.91
+     },
+     "init": {
+      "home_water": 0.73,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.0
+     },
+     "live_time": "12-30 03:50",
+     "init_time": "12-20 02:33"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.81,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.03
+     },
+     "init": {
+      "home_water": 0.86,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 0.98
+     },
+     "live_time": "12-29 08:44",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.0,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.73
+     },
+     "init": {
+      "home_water": 1.05,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.7
+     },
+     "live_time": "12-28 07:04",
+     "init_time": "12-27 17:43"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.8,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.05
+     },
+     "init": {
+      "home_water": 0.8,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.05
+     },
+     "live_time": "12-30 10:54",
+     "init_time": "12-20 01:42"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.1,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.73
+     },
+     "init": {
+      "home_water": 1.1,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.73
+     },
+     "live_time": "12-30 03:49",
+     "init_time": "12-21 21:39"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.83,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.06
+     },
+     "init": {
+      "home_water": 0.85,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.03
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 09:38"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.83,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.04
+     },
+     "init": {
+      "home_water": 0.85,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 0.99
+     },
+     "live_time": "12-30 11:35",
+     "init_time": "12-24 19:03"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.88,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.08
+     },
+     "init": {
+      "home_water": 0.84,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.12
+     },
+     "live_time": "12-29 08:49",
+     "init_time": "12-18 20:20"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.8,
+      "handicap_text": "平手/半球 降",
+      "handicap_ref": -0.25,
+      "away_water": 1.0
+     },
+     "init": {
+      "home_water": 1.03,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.78
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-18 21:03"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.85,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.06
+     },
+     "init": {
+      "home_water": 0.9,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 0.92
+     },
+     "live_time": "12-30 09:25",
+     "init_time": "12-21 04:09"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.06,
+      "handicap_text": "半球 升",
+      "handicap_ref": -0.5,
+      "away_water": 0.84
+     },
+     "init": {
+      "home_water": 0.86,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.04
+     },
+     "live_time": "12-30 10:15",
+     "init_time": "12-21 21:23"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.86,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.06
+     },
+     "init": {
+      "home_water": 0.87,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.01
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-21 05:14"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.75,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.03
+     },
+     "init": {
+      "home_water": 0.75,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.03
+     },
+     "live_time": "12-28 19:31",
+     "init_time": "12-28 19:31"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.08,
+      "handicap_text": "半球 升",
+      "handicap_ref": -0.5,
+      "away_water": 0.82
+     },
+     "init": {
+      "home_water": 0.87,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.01
+     },
+     "live_time": "12-30 11:03",
+     "init_time": "12-21 05:20"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.78,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.02
+     },
+     "init": {
+      "home_water": 0.75,
+      "handicap_text": "平手/半球",
+      "handicap_ref": -0.25,
+      "away_water": 1.03
+     },
+     "live_time": "12-30 11:36",
+     "init_time": "12-18 20:24"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.85,
+      "handicap_text": "平手/半球 降",
+      "handicap_ref": -0.25,
+      "away_water": 1.05
+     },
+     "init": {
+      "home_water": 1.06,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.82
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-20 03:43"
+    }
+   ],
+   "daxiao": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.73,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.67,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.1
+     },
+     "live_time": "12-21 05:20",
+     "init_time": "12-20 01:58"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.81,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.99,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.81
+     },
+     "live_time": "12-30 09:25",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.75,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.75,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "live_time": "12-30 05:52",
+     "init_time": "12-27 06:09"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.8,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.93,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.93
+     },
+     "live_time": "12-30 09:36",
+     "init_time": "12-20 01:42"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.75,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.75,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "live_time": "12-30 05:06",
+     "init_time": "12-21 21:31"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.03
+     },
+     "init": {
+      "over_water": 1.02,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.84
+     },
+     "live_time": "12-30 11:54",
+     "init_time": "12-21 09:38"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.01
+     },
+     "init": {
+      "over_water": 1.0,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.82
+     },
+     "live_time": "12-30 11:56",
+     "init_time": "12-24 19:03"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.89,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "init": {
+      "over_water": 0.79,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.19
+     },
+     "live_time": "12-29 08:48",
+     "init_time": "12-18 19:40"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.82,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 0.98
+     },
+     "init": {
+      "over_water": 0.89,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.9
+     },
+     "live_time": "12-30 11:56",
+     "init_time": "12-18 21:03"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "init": {
+      "over_water": 0.81,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.01
+     },
+     "live_time": "12-30 09:25",
+     "init_time": "12-21 04:09"
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.84,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.02
+     },
+     "init": {
+      "over_water": 0.88,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.86
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-20 00:56"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.88,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 1.03,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.85
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-21 21:23"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.84,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.06
+     },
+     "init": {
+      "over_water": 1.04,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.82
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-21 05:14"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.9,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.8
+     },
+     "init": {
+      "over_water": 0.9,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.8
+     },
+     "live_time": "12-28 19:30",
+     "init_time": "12-28 19:30"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.82,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.06
+     },
+     "init": {
+      "over_water": 1.04,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.82
+     },
+     "live_time": "12-30 09:28",
+     "init_time": "12-21 05:20"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 1.0,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.79
+     },
+     "init": {
+      "over_water": 0.88,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.88
+     },
+     "live_time": "12-30 07:48",
+     "init_time": "12-18 20:24"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.83,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "init": {
+      "over_water": 0.93,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.93
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-20 03:43"
+    }
+   ],
+   "urls": {
+    "ouzhi": "https://odds.500.com/fenxi/ouzhi-1420615.shtml",
+    "yazhi": "https://odds.500.com/fenxi/yazhi-1420615.shtml",
+    "daxiao": "https://odds.500.com/fenxi/daxiao-1420615.shtml"
+   }
+  },
+  "周三006": {
+   "fid": "1420605",
+   "titles": {
+    "ouzhi": "富勒姆VS阿森纳(2026/2027英超)-百家欧指-500彩票网",
+    "yazhi": "富勒姆VS阿森纳(2026/2027英超)-亚指对比-500彩票网",
+    "daxiao": "富勒姆VS阿森纳(2026/2027英超)-大小对比-500彩票网"
+   },
+   "ouzhi": [
+    {
+     "cid": "1",
+     "name": "官*",
+     "data_time": "2026-12-30 11:27:08",
+     "init": [
+      6.35,
+      4.15,
+      1.35
+     ],
+     "live": [
+      6.75,
+      4.4,
+      1.31
+     ]
+    },
+    {
+     "cid": "293",
+     "name": "威***",
+     "data_time": "2026-12-30 09:32:13",
+     "init": [
+      6.0,
+      4.0,
+      1.5
+     ],
+     "live": [
+      6.5,
+      4.2,
+      1.5
+     ]
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "data_time": "2026-12-30 09:34:47",
+     "init": [
+      5.25,
+      3.92,
+      1.5
+     ],
+     "live": [
+      6.0,
+      4.35,
+      1.4
+     ]
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "data_time": "2026-12-29 00:11:51",
+     "init": [
+      6.0,
+      4.4,
+      1.5
+     ],
+     "live": [
+      6.0,
+      4.33,
+      1.48
+     ]
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "data_time": "2026-12-29 22:05:43",
+     "init": [
+      5.75,
+      4.1,
+      1.5
+     ],
+     "live": [
+      7.0,
+      4.33,
+      1.48
+     ]
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "data_time": "2026-12-29 17:48:27",
+     "init": [
+      5.5,
+      4.1,
+      1.6
+     ],
+     "live": [
+      6.5,
+      4.2,
+      1.53
+     ]
+    },
+    {
+     "cid": "8",
+     "name": "S***",
+     "data_time": "2026-12-30 08:05:21",
+     "init": [
+      5.75,
+      4.25,
+      1.52
+     ],
+     "live": [
+      7.0,
+      4.25,
+      1.48
+     ]
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "data_time": "2026-12-30 11:41:18",
+     "init": [
+      5.2,
+      4.2,
+      1.64
+     ],
+     "live": [
+      6.3,
+      4.5,
+      1.51
+     ]
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "data_time": "2026-12-30 02:31:45",
+     "init": [
+      5.2,
+      3.9,
+      1.57
+     ],
+     "live": [
+      6.5,
+      4.2,
+      1.45
+     ]
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "data_time": "2026-12-30 12:02:15",
+     "init": [
+      6.0,
+      4.1,
+      1.5
+     ],
+     "live": [
+      6.5,
+      4.1,
+      1.5
+     ]
+    },
+    {
+     "cid": "12",
+     "name": "O*****",
+     "data_time": "2026-12-30 08:20:55",
+     "init": [
+      6.0,
+      4.4,
+      1.49
+     ],
+     "live": [
+      6.0,
+      4.2,
+      1.5
+     ]
+    },
+    {
+     "cid": "11",
+     "name": "B***",
+     "data_time": "2026-12-30 12:03:35",
+     "init": [
+      6.0,
+      4.5,
+      1.5
+     ],
+     "live": [
+      5.75,
+      4.33,
+      1.53
+     ]
+    },
+    {
+     "cid": "13",
+     "name": "G**********",
+     "data_time": "2026-12-30 02:25:11",
+     "init": [
+      6.0,
+      4.5,
+      1.5
+     ],
+     "live": [
+      6.25,
+      4.33,
+      1.5
+     ]
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "data_time": "2026-12-30 11:22:43",
+     "init": [
+      5.25,
+      4.07,
+      1.59
+     ],
+     "live": [
+      6.43,
+      4.41,
+      1.53
+     ]
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "data_time": "2026-12-30 12:02:34",
+     "init": [
+      6.0,
+      4.2,
+      1.52
+     ],
+     "live": [
+      6.6,
+      4.1,
+      1.51
+     ]
+    },
+    {
+     "cid": "14",
+     "name": "C****",
+     "data_time": "2026-12-30 02:18:15",
+     "init": [
+      6.0,
+      4.5,
+      1.5
+     ],
+     "live": [
+      6.0,
+      4.33,
+      1.48
+     ]
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "data_time": "2026-12-30 11:54:45",
+     "init": [
+      4.87,
+      3.79,
+      1.58
+     ],
+     "live": [
+      5.8,
+      3.96,
+      1.47
+     ]
+    },
+    {
+     "cid": "291",
+     "name": "U***********",
+     "data_time": "2026-12-30 06:21:23",
+     "init": [
+      5.4,
+      4.25,
+      1.63
+     ],
+     "live": [
+      7.5,
+      4.5,
+      1.45
+     ]
+    },
+    {
+     "cid": "275",
+     "name": "S****************",
+     "data_time": "2026-12-30 12:02:49",
+     "init": [
+      6.0,
+      4.5,
+      1.51
+     ],
+     "live": [
+      6.0,
+      4.4,
+      1.53
+     ]
+    },
+    {
+     "cid": "127",
+     "name": "I**********",
+     "data_time": "2026-12-29 10:51:12",
+     "init": [
+      4.65,
+      3.85,
+      1.65
+     ],
+     "live": [
+      6.2,
+      4.25,
+      1.47
+     ]
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "data_time": "2026-12-30 12:01:33",
+     "init": [
+      4.65,
+      3.85,
+      1.65
+     ],
+     "live": [
+      6.3,
+      4.25,
+      1.52
+     ]
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "data_time": "2026-12-30 03:28:21",
+     "init": [
+      6.1,
+      4.2,
+      1.37
+     ],
+     "live": [
+      6.2,
+      4.2,
+      1.37
+     ]
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "data_time": "2026-12-30 12:02:47",
+     "init": [
+      4.65,
+      3.85,
+      1.65
+     ],
+     "live": [
+      6.3,
+      4.25,
+      1.52
+     ]
+    },
+    {
+     "cid": "15",
+     "name": "E******",
+     "data_time": "2026-12-30 08:05:19",
+     "init": [
+      5.4,
+      4.1,
+      1.58
+     ],
+     "live": [
+      7.0,
+      4.2,
+      1.47
+     ]
+    },
+    {
+     "cid": "1487",
+     "name": "8*******",
+     "data_time": "2026-12-27 02:30:55",
+     "init": [
+      5.0,
+      3.8,
+      1.61
+     ],
+     "live": [
+      6.0,
+      4.2,
+      1.5
+     ]
+    },
+    {
+     "cid": "1488",
+     "name": "大**",
+     "data_time": "2026-12-30 09:44:25",
+     "init": [
+      5.8,
+      4.3,
+      1.57
+     ],
+     "live": [
+      6.8,
+      4.6,
+      1.49
+     ]
+    },
+    {
+     "cid": "18",
+     "name": "必*",
+     "data_time": "2026-12-30 10:39:53",
+     "init": [
+      3.9,
+      3.2,
+      1.58
+     ],
+     "live": [
+      7.0,
+      4.4,
+      1.47
+     ]
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "data_time": "2026-12-30 08:14:05",
+     "init": [
+      6.0,
+      4.1,
+      1.53
+     ],
+     "live": [
+      6.25,
+      4.2,
+      1.51
+     ]
+    },
+    {
+     "cid": "1259",
+     "name": "1****",
+     "data_time": "2026-12-30 02:16:48",
+     "init": [
+      6.39,
+      4.44,
+      1.58
+     ],
+     "live": [
+      7.01,
+      4.52,
+      1.54
+     ]
+    },
+    {
+     "cid": "103",
+     "name": "E*****",
+     "data_time": "2026-12-30 11:54:19",
+     "init": [
+      5.25,
+      4.2,
+      1.58
+     ],
+     "live": [
+      6.5,
+      4.4,
+      1.5
+     ]
+    }
+   ],
+   "yazhi": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.85,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.75
+     },
+     "init": {
+      "home_water": 0.8,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.91
+     },
+     "live_time": "12-30 09:36",
+     "init_time": "12-20 04:42"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.02,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.82
+     },
+     "init": {
+      "home_water": 0.87,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.97
+     },
+     "live_time": "12-30 09:35",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.57,
+      "handicap_text": "受球半",
+      "handicap_ref": 1.5,
+      "away_water": 1.25
+     },
+     "init": {
+      "home_water": 0.57,
+      "handicap_text": "受球半",
+      "handicap_ref": 1.5,
+      "away_water": 1.25
+     },
+     "live_time": "12-27 17:43",
+     "init_time": "12-27 17:43"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.03,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.83
+     },
+     "init": {
+      "home_water": 0.98,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.88
+     },
+     "live_time": "12-30 10:08",
+     "init_time": "12-20 02:14"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.9,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.83
+     },
+     "init": {
+      "home_water": 0.75,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.97
+     },
+     "live_time": "12-30 12:00",
+     "init_time": "12-21 21:39"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.04,
+      "handicap_text": "受一球 降",
+      "handicap_ref": 1.0,
+      "away_water": 0.85
+     },
+     "init": {
+      "home_water": 1.07,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.81
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 09:35"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.99,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.87
+     },
+     "init": {
+      "home_water": 0.85,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.97
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-24 19:03"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.98,
+      "handicap_text": "受一球 降",
+      "handicap_ref": 1.0,
+      "away_water": 0.79
+     },
+     "init": {
+      "home_water": 1.33,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.71
+     },
+     "live_time": "12-30 02:17",
+     "init_time": "12-20 01:43"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.96,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.84
+     },
+     "init": {
+      "home_water": 0.94,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.85
+     },
+     "live_time": "12-30 12:03",
+     "init_time": "12-20 02:22"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.0,
+      "handicap_text": "受一球 降",
+      "handicap_ref": 1.0,
+      "away_water": 0.9
+     },
+     "init": {
+      "home_water": 1.01,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.82
+     },
+     "live_time": "12-30 11:23",
+     "init_time": "12-21 04:36"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.02,
+      "handicap_text": "受一球 降",
+      "handicap_ref": 1.0,
+      "away_water": 0.88
+     },
+     "init": {
+      "home_water": 1.08,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.82
+     },
+     "live_time": "12-30 11:54",
+     "init_time": "12-21 21:21"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.0,
+      "handicap_text": "受一球 降",
+      "handicap_ref": 1.0,
+      "away_water": 0.92
+     },
+     "init": {
+      "home_water": 1.08,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.8
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-21 04:49"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.75,
+      "handicap_text": "受一球/球半",
+      "handicap_ref": 1.25,
+      "away_water": 1.03
+     },
+     "init": {
+      "home_water": 0.75,
+      "handicap_text": "受一球/球半",
+      "handicap_ref": 1.25,
+      "away_water": 1.03
+     },
+     "live_time": "12-28 19:31",
+     "init_time": "12-28 19:31"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 1.05,
+      "handicap_text": "受一球 降",
+      "handicap_ref": 1.0,
+      "away_water": 0.85
+     },
+     "init": {
+      "home_water": 1.08,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.8
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-21 04:58"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.95,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.83
+     },
+     "init": {
+      "home_water": 0.91,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.85
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-20 01:08"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "home_water": 0.99,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.91
+     },
+     "init": {
+      "home_water": 0.99,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.89
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-20 08:38"
+    }
+   ],
+   "daxiao": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.73,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.7,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "live_time": "12-30 08:02",
+     "init_time": "12-20 01:58"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.81,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.95,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.85
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.75,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.95
+     },
+     "init": {
+      "over_water": 0.7,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "live_time": "12-30 12:03",
+     "init_time": "12-27 06:09"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 1.0,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.85
+     },
+     "live_time": "12-30 10:08",
+     "init_time": "12-20 02:14"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.77,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.97
+     },
+     "init": {
+      "over_water": 0.73,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.1
+     },
+     "live_time": "12-30 10:06",
+     "init_time": "12-21 21:31"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.86,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.02
+     },
+     "init": {
+      "over_water": 0.99,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.87
+     },
+     "live_time": "12-30 09:48",
+     "init_time": "12-21 09:35"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 1.06,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.79
+     },
+     "init": {
+      "over_water": 0.96,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.86
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-24 19:03"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 1.07,
+      "line_text": "2.5/3↑",
+      "line": 2.75,
+      "under_water": 0.87
+     },
+     "init": {
+      "over_water": 0.87,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.08
+     },
+     "live_time": "12-30 02:17",
+     "init_time": "12-20 01:43"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.81,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.91,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.88
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-20 02:22"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 1.06,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.84
+     },
+     "init": {
+      "over_water": 0.97,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.82
+     },
+     "live_time": "12-30 11:23",
+     "init_time": "12-21 04:36"
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.83,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.03
+     },
+     "init": {
+      "over_water": 0.78,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.97
+     },
+     "live_time": "12-30 12:01",
+     "init_time": "12-20 00:57"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.88,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 1.0,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.88
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-21 21:21"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "init": {
+      "over_water": 1.03,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.83
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-21 04:49"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.83,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.87
+     },
+     "init": {
+      "over_water": 0.78,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.92
+     },
+     "live_time": "12-30 03:29",
+     "init_time": "12-28 19:30"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.88,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 1.03,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.83
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-21 04:58"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.82,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 0.97
+     },
+     "init": {
+      "over_water": 0.97,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.8
+     },
+     "live_time": "12-30 11:55",
+     "init_time": "12-20 01:09"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:49",
+     "live": {
+      "over_water": 0.83,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "init": {
+      "over_water": 0.96,
+      "line_text": "2.5/3",
+      "line": 2.75,
+      "under_water": 0.9
+     },
+     "live_time": "12-30 11:58",
+     "init_time": "12-20 08:38"
+    }
+   ],
+   "urls": {
+    "ouzhi": "https://odds.500.com/fenxi/ouzhi-1420605.shtml",
+    "yazhi": "https://odds.500.com/fenxi/yazhi-1420605.shtml",
+    "daxiao": "https://odds.500.com/fenxi/daxiao-1420605.shtml"
+   }
+  },
+  "周三007": {
+   "fid": "1420595",
+   "titles": {
+    "ouzhi": "阿斯顿维拉VS利物浦(2026/2027英超)-百家欧指-500彩票网",
+    "yazhi": "阿斯顿维拉VS利物浦(2026/2027英超)-亚指对比-500彩票网",
+    "daxiao": "阿斯顿维拉VS利物浦(2026/2027英超)-大小对比-500彩票网"
+   },
+   "ouzhi": [
+    {
+     "cid": "1",
+     "name": "官*",
+     "data_time": "2026-12-30 11:45:05",
+     "init": [
+      2.46,
+      3.68,
+      2.17
+     ],
+     "live": [
+      2.38,
+      3.33,
+      2.39
+     ]
+    },
+    {
+     "cid": "293",
+     "name": "威***",
+     "data_time": "2026-12-29 18:01:48",
+     "init": [
+      2.9,
+      3.6,
+      2.2
+     ],
+     "live": [
+      2.5,
+      3.8,
+      2.45
+     ]
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "data_time": "2026-12-30 12:02:52",
+     "init": [
+      2.53,
+      3.67,
+      2.25
+     ],
+     "live": [
+      2.35,
+      3.75,
+      2.37
+     ]
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "data_time": "2026-12-30 03:44:27",
+     "init": [
+      2.62,
+      3.75,
+      2.4
+     ],
+     "live": [
+      2.45,
+      3.8,
+      2.5
+     ]
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "data_time": "2026-12-30 04:46:42",
+     "init": [
+      2.88,
+      3.7,
+      2.2
+     ],
+     "live": [
+      2.55,
+      3.8,
+      2.5
+     ]
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "data_time": "2026-12-29 17:54:25",
+     "init": [
+      2.7,
+      3.9,
+      2.4
+     ],
+     "live": [
+      2.6,
+      3.65,
+      2.55
+     ]
+    },
+    {
+     "cid": "8",
+     "name": "S***",
+     "data_time": "2026-12-30 05:36:40",
+     "init": [
+      2.5,
+      3.75,
+      2.45
+     ],
+     "live": [
+      2.45,
+      3.75,
+      2.6
+     ]
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "data_time": "2026-12-30 11:01:31",
+     "init": [
+      2.72,
+      4.05,
+      2.34
+     ],
+     "live": [
+      2.5,
+      3.9,
+      2.58
+     ]
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "data_time": "2026-12-30 11:56:39",
+     "init": [
+      2.6,
+      3.7,
+      2.32
+     ],
+     "live": [
+      2.6,
+      3.6,
+      2.5
+     ]
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "data_time": "2026-12-30 11:58:22",
+     "init": [
+      2.88,
+      3.8,
+      2.15
+     ],
+     "live": [
+      2.45,
+      3.8,
+      2.45
+     ]
+    },
+    {
+     "cid": "12",
+     "name": "O*****",
+     "data_time": "2026-12-30 04:00:58",
+     "init": [
+      2.55,
+      3.8,
+      2.37
+     ],
+     "live": [
+      2.45,
+      3.8,
+      2.5
+     ]
+    },
+    {
+     "cid": "11",
+     "name": "B***",
+     "data_time": "2026-12-30 03:45:54",
+     "init": [
+      2.55,
+      3.9,
+      2.4
+     ],
+     "live": [
+      2.45,
+      3.9,
+      2.5
+     ]
+    },
+    {
+     "cid": "13",
+     "name": "G**********",
+     "data_time": "2026-12-30 04:00:45",
+     "init": [
+      2.55,
+      3.9,
+      2.4
+     ],
+     "live": [
+      2.45,
+      3.9,
+      2.5
+     ]
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "data_time": "2026-12-30 08:14:32",
+     "init": [
+      2.57,
+      3.96,
+      2.4
+     ],
+     "live": [
+      2.54,
+      3.93,
+      2.61
+     ]
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "data_time": "2026-12-30 11:56:46",
+     "init": [
+      3.0,
+      3.75,
+      2.18
+     ],
+     "live": [
+      2.5,
+      3.55,
+      2.55
+     ]
+    },
+    {
+     "cid": "14",
+     "name": "C****",
+     "data_time": "2026-12-30 03:45:15",
+     "init": [
+      2.6,
+      3.9,
+      2.4
+     ],
+     "live": [
+      2.45,
+      3.9,
+      2.5
+     ]
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "data_time": "2026-12-30 11:56:16",
+     "init": [
+      2.54,
+      3.64,
+      2.31
+     ],
+     "live": [
+      2.53,
+      3.4,
+      2.42
+     ]
+    },
+    {
+     "cid": "291",
+     "name": "U***********",
+     "data_time": "2026-12-30 07:06:17",
+     "init": [
+      2.75,
+      4.1,
+      2.33
+     ],
+     "live": [
+      2.45,
+      3.85,
+      2.6
+     ]
+    },
+    {
+     "cid": "275",
+     "name": "S****************",
+     "data_time": "2026-12-30 03:45:51",
+     "init": [
+      2.6,
+      3.9,
+      2.45
+     ],
+     "live": [
+      2.5,
+      3.9,
+      2.55
+     ]
+    },
+    {
+     "cid": "127",
+     "name": "I**********",
+     "data_time": "2026-12-23 22:41:42",
+     "init": [
+      2.49,
+      3.8,
+      2.41
+     ],
+     "live": [
+      2.6,
+      3.8,
+      2.31
+     ]
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "data_time": "2026-12-30 12:02:13",
+     "init": [
+      2.49,
+      3.8,
+      2.41
+     ],
+     "live": [
+      2.5,
+      3.9,
+      2.55
+     ]
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "data_time": "2026-12-30 00:41:09",
+     "init": [
+      2.47,
+      3.5,
+      2.29
+     ],
+     "live": [
+      2.37,
+      3.5,
+      2.37
+     ]
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "data_time": "2026-12-30 12:03:50",
+     "init": [
+      2.49,
+      3.8,
+      2.41
+     ],
+     "live": [
+      2.47,
+      3.9,
+      2.58
+     ]
+    },
+    {
+     "cid": "15",
+     "name": "E******",
+     "data_time": "2026-12-30 04:30:11",
+     "init": [
+      2.5,
+      3.85,
+      2.5
+     ],
+     "live": [
+      2.45,
+      3.7,
+      2.6
+     ]
+    },
+    {
+     "cid": "1487",
+     "name": "8*******",
+     "data_time": "2026-12-28 10:23:58",
+     "init": [
+      2.6,
+      3.8,
+      2.3
+     ],
+     "live": [
+      2.5,
+      3.75,
+      2.45
+     ]
+    },
+    {
+     "cid": "1488",
+     "name": "大**",
+     "data_time": "2026-12-30 06:08:35",
+     "init": [
+      2.7,
+      3.85,
+      2.39
+     ],
+     "live": [
+      2.55,
+      3.9,
+      2.55
+     ]
+    },
+    {
+     "cid": "18",
+     "name": "必*",
+     "data_time": "2026-12-30 05:36:51",
+     "init": [
+      2.66,
+      2.86,
+      2.28
+     ],
+     "live": [
+      2.5,
+      3.8,
+      2.63
+     ]
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "data_time": "2026-12-30 11:31:55",
+     "init": [
+      2.95,
+      3.8,
+      2.15
+     ],
+     "live": [
+      2.45,
+      3.8,
+      2.55
+     ]
+    },
+    {
+     "cid": "1259",
+     "name": "1****",
+     "data_time": "2026-12-29 15:51:59",
+     "init": [
+      3.09,
+      3.92,
+      2.29
+     ],
+     "live": [
+      2.64,
+      4.06,
+      2.56
+     ]
+    },
+    {
+     "cid": "103",
+     "name": "E*****",
+     "data_time": "2026-12-30 06:08:59",
+     "init": [
+      2.65,
+      3.85,
+      2.35
+     ],
+     "live": [
+      2.55,
+      3.8,
+      2.5
+     ]
+    }
+   ],
+   "yazhi": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.91,
+      "handicap_text": "平手 升",
+      "handicap_ref": 0.0,
+      "away_water": 0.8
+     },
+     "init": {
+      "home_water": 0.85,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.85
+     },
+     "live_time": "12-29 21:47",
+     "init_time": "12-20 02:33"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.9,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.94
+     },
+     "init": {
+      "home_water": 1.03,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.81
+     },
+     "live_time": "12-30 11:56",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.55,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.3
+     },
+     "init": {
+      "home_water": 0.55,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 1.3
+     },
+     "live_time": "12-27 17:43",
+     "init_time": "12-27 17:43"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.93,
+      "handicap_text": "平手 升",
+      "handicap_ref": 0.0,
+      "away_water": 0.93
+     },
+     "init": {
+      "home_water": 0.88,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.98
+     },
+     "live_time": "12-30 11:50",
+     "init_time": "12-20 01:41"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.85,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.85
+     },
+     "init": {
+      "home_water": 0.97,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.75
+     },
+     "live_time": "12-29 17:55",
+     "init_time": "12-21 21:39"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.92,
+      "handicap_text": "平手 升",
+      "handicap_ref": 0.0,
+      "away_water": 0.97
+     },
+     "init": {
+      "home_water": 0.82,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 1.06
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 09:43"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.88,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.99
+     },
+     "init": {
+      "home_water": 1.05,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.8
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-24 19:37"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.99,
+      "handicap_text": "平手 升",
+      "handicap_ref": 0.0,
+      "away_water": 0.94
+     },
+     "init": {
+      "home_water": 0.97,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.97
+     },
+     "live_time": "12-28 10:19",
+     "init_time": "12-18 20:17"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.88,
+      "handicap_text": "平手 升",
+      "handicap_ref": 0.0,
+      "away_water": 0.91
+     },
+     "init": {
+      "home_water": 0.9,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.9
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-18 20:42"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.93,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.97
+     },
+     "init": {
+      "home_water": 0.97,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.85
+     },
+     "live_time": "12-30 07:32",
+     "init_time": "12-21 04:10"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.87,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 1.03
+     },
+     "init": {
+      "home_water": 1.04,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.86
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-21 21:25"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.94,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.98
+     },
+     "init": {
+      "home_water": 0.99,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.89
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 05:12"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.88,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.88
+     },
+     "init": {
+      "home_water": 0.96,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.81
+     },
+     "live_time": "12-30 00:42",
+     "init_time": "12-27 19:31"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.94,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.96
+     },
+     "init": {
+      "home_water": 0.99,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.89
+     },
+     "live_time": "12-30 11:20",
+     "init_time": "12-21 05:20"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.88,
+      "handicap_text": "平手 升",
+      "handicap_ref": 0.0,
+      "away_water": 0.9
+     },
+     "init": {
+      "home_water": 0.88,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.88
+     },
+     "live_time": "12-30 11:38",
+     "init_time": "12-18 20:20"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:03:45",
+     "live": {
+      "home_water": 0.86,
+      "handicap_text": "平手 升",
+      "handicap_ref": 0.0,
+      "away_water": 1.04
+     },
+     "init": {
+      "home_water": 0.91,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 0.97
+     },
+     "live_time": "12-30 12:03",
+     "init_time": "12-20 03:43"
+    }
+   ],
+   "daxiao": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.05,
+      "line_text": "3.5",
+      "line": 3.5,
+      "under_water": 0.7
+     },
+     "init": {
+      "over_water": 1.2,
+      "line_text": "3.5",
+      "line": 3.5,
+      "under_water": 0.62
+     },
+     "live_time": "12-21 11:14",
+     "init_time": "12-20 01:58"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.86,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.94
+     },
+     "init": {
+      "over_water": 0.83,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.97
+     },
+     "live_time": "12-30 11:58",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.4,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.7
+     },
+     "init": {
+      "over_water": 0.4,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.8
+     },
+     "live_time": "12-28 13:47",
+     "init_time": "12-27 06:09"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "3/3.5↑",
+      "line": 3.25,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.8,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 1.05
+     },
+     "live_time": "12-30 11:39",
+     "init_time": "12-20 01:41"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.0,
+      "line_text": "3.5",
+      "line": 3.5,
+      "under_water": 0.75
+     },
+     "init": {
+      "over_water": 0.97,
+      "line_text": "3.5",
+      "line": 3.5,
+      "under_water": 0.8
+     },
+     "live_time": "12-28 05:11",
+     "init_time": "12-21 21:31"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.91,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.97
+     },
+     "init": {
+      "over_water": 0.86,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 1.0
+     },
+     "live_time": "12-30 11:39",
+     "init_time": "12-21 09:43"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.9,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.95
+     },
+     "init": {
+      "over_water": 0.85,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.97
+     },
+     "live_time": "12-30 11:56",
+     "init_time": "12-24 19:37"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.86,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.93
+     },
+     "init": {
+      "over_water": 0.95,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.84
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-18 20:42"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.11,
+      "line_text": "3.5",
+      "line": 3.5,
+      "under_water": 0.84
+     },
+     "init": {
+      "over_water": 1.29,
+      "line_text": "3.5",
+      "line": 3.5,
+      "under_water": 0.73
+     },
+     "live_time": "12-30 09:40",
+     "init_time": "12-18 19:40"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.9,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.82,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.99
+     },
+     "live_time": "12-30 09:42",
+     "init_time": "12-21 04:10"
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.91,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.94
+     },
+     "init": {
+      "over_water": 0.97,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.78
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-20 00:56"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.93,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.95
+     },
+     "init": {
+      "over_water": 0.88,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 1.0
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-21 21:25"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.91,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.85,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 1.01
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-21 05:12"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.9,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.8
+     },
+     "init": {
+      "over_water": 0.9,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.8
+     },
+     "live_time": "12-27 19:30",
+     "init_time": "12-27 19:30"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.86,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 1.02
+     },
+     "init": {
+      "over_water": 0.85,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 1.01
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-21 05:20"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.83,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.96
+     },
+     "init": {
+      "over_water": 0.94,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.83
+     },
+     "live_time": "12-30 11:29",
+     "init_time": "12-18 20:20"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.87,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 1.01
+     },
+     "init": {
+      "over_water": 1.03,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.83
+     },
+     "live_time": "12-30 12:03",
+     "init_time": "12-20 03:43"
+    }
+   ],
+   "urls": {
+    "ouzhi": "https://odds.500.com/fenxi/ouzhi-1420595.shtml",
+    "yazhi": "https://odds.500.com/fenxi/yazhi-1420595.shtml",
+    "daxiao": "https://odds.500.com/fenxi/daxiao-1420595.shtml"
+   }
+  },
+  "周三008": {
+   "fid": "1420611",
+   "titles": {
+    "ouzhi": "伊普斯维奇VS切尔西(2026/2027英超)-百家欧指-500彩票网",
+    "yazhi": "伊普斯维奇VS切尔西(2026/2027英超)-亚指对比-500彩票网",
+    "daxiao": "伊普斯维奇VS切尔西(2026/2027英超)-大小对比-500彩票网"
+   },
+   "ouzhi": [
+    {
+     "cid": "1",
+     "name": "官*",
+     "data_time": "2026-12-29 21:21:58",
+     "init": [
+      4.85,
+      4.05,
+      1.46
+     ],
+     "live": [
+      4.97,
+      4.1,
+      1.44
+     ]
+    },
+    {
+     "cid": "293",
+     "name": "威***",
+     "data_time": "2026-12-29 23:55:39",
+     "init": [
+      4.6,
+      4.2,
+      1.62
+     ],
+     "live": [
+      4.75,
+      4.0,
+      1.62
+     ]
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "data_time": "2026-12-30 12:02:59",
+     "init": [
+      4.15,
+      3.93,
+      1.62
+     ],
+     "live": [
+      4.15,
+      3.85,
+      1.63
+     ]
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "data_time": "2026-12-30 01:06:08",
+     "init": [
+      4.6,
+      4.0,
+      1.67
+     ],
+     "live": [
+      4.8,
+      4.0,
+      1.65
+     ]
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "data_time": "2026-12-30 11:26:30",
+     "init": [
+      4.75,
+      4.2,
+      1.6
+     ],
+     "live": [
+      4.75,
+      4.2,
+      1.67
+     ]
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "data_time": "2026-12-30 11:33:49",
+     "init": [
+      4.5,
+      4.2,
+      1.7
+     ],
+     "live": [
+      5.0,
+      4.2,
+      1.63
+     ]
+    },
+    {
+     "cid": "8",
+     "name": "S***",
+     "data_time": "2026-12-30 05:25:56",
+     "init": [
+      4.25,
+      4.25,
+      1.67
+     ],
+     "live": [
+      5.0,
+      4.0,
+      1.65
+     ]
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "data_time": "2026-12-29 21:34:17",
+     "init": [
+      4.3,
+      4.35,
+      1.73
+     ],
+     "live": [
+      5.0,
+      4.35,
+      1.64
+     ]
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "data_time": "2026-12-30 11:27:46",
+     "init": [
+      4.4,
+      4.0,
+      1.65
+     ],
+     "live": [
+      4.6,
+      4.1,
+      1.66
+     ]
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "data_time": "2026-12-30 12:02:20",
+     "init": [
+      4.8,
+      4.33,
+      1.57
+     ],
+     "live": [
+      4.8,
+      4.1,
+      1.62
+     ]
+    },
+    {
+     "cid": "12",
+     "name": "O*****",
+     "data_time": "2026-12-30 01:11:30",
+     "init": [
+      4.5,
+      4.0,
+      1.66
+     ],
+     "live": [
+      4.75,
+      4.0,
+      1.63
+     ]
+    },
+    {
+     "cid": "11",
+     "name": "B***",
+     "data_time": "2026-12-30 01:07:39",
+     "init": [
+      4.6,
+      4.1,
+      1.68
+     ],
+     "live": [
+      4.8,
+      4.1,
+      1.65
+     ]
+    },
+    {
+     "cid": "13",
+     "name": "G**********",
+     "data_time": "2026-12-30 01:11:10",
+     "init": [
+      4.6,
+      4.1,
+      1.68
+     ],
+     "live": [
+      4.8,
+      4.1,
+      1.65
+     ]
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "data_time": "2026-12-30 11:22:14",
+     "init": [
+      3.75,
+      3.87,
+      1.86
+     ],
+     "live": [
+      4.74,
+      4.29,
+      1.69
+     ]
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "data_time": "2026-12-30 12:02:32",
+     "init": [
+      4.8,
+      3.95,
+      1.6
+     ],
+     "live": [
+      4.8,
+      3.85,
+      1.67
+     ]
+    },
+    {
+     "cid": "14",
+     "name": "C****",
+     "data_time": "2026-12-30 01:13:13",
+     "init": [
+      4.6,
+      4.2,
+      1.67
+     ],
+     "live": [
+      4.8,
+      4.2,
+      1.65
+     ]
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "data_time": "2026-12-30 11:56:37",
+     "init": [
+      4.26,
+      3.86,
+      1.64
+     ],
+     "live": [
+      4.34,
+      3.78,
+      1.65
+     ]
+    },
+    {
+     "cid": "291",
+     "name": "U***********",
+     "data_time": "2026-12-30 07:06:47",
+     "init": [
+      4.5,
+      4.2,
+      1.7
+     ],
+     "live": [
+      5.5,
+      4.2,
+      1.58
+     ]
+    },
+    {
+     "cid": "275",
+     "name": "S****************",
+     "data_time": "2026-12-29 14:57:44",
+     "init": [
+      4.6,
+      4.1,
+      1.68
+     ],
+     "live": [
+      5.0,
+      4.2,
+      1.63
+     ]
+    },
+    {
+     "cid": "127",
+     "name": "I**********",
+     "data_time": "2026-12-25 04:22:31",
+     "init": [
+      4.05,
+      3.8,
+      1.75
+     ],
+     "live": [
+      4.45,
+      3.9,
+      1.66
+     ]
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "data_time": "2026-12-30 12:01:18",
+     "init": [
+      4.05,
+      3.8,
+      1.75
+     ],
+     "live": [
+      4.6,
+      4.1,
+      1.7
+     ]
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "data_time": "2026-12-30 00:52:27",
+     "init": [
+      4.85,
+      4.05,
+      1.48
+     ],
+     "live": [
+      4.65,
+      4.0,
+      1.51
+     ]
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "data_time": "2026-12-30 12:03:42",
+     "init": [
+      4.05,
+      3.8,
+      1.75
+     ],
+     "live": [
+      4.6,
+      4.1,
+      1.7
+     ]
+    },
+    {
+     "cid": "15",
+     "name": "E******",
+     "data_time": "2026-12-30 05:36:47",
+     "init": [
+      4.3,
+      4.3,
+      1.68
+     ],
+     "live": [
+      5.0,
+      4.0,
+      1.63
+     ]
+    },
+    {
+     "cid": "1487",
+     "name": "8*******",
+     "data_time": "2026-12-29 06:00:05",
+     "init": [
+      4.8,
+      4.0,
+      1.61
+     ],
+     "live": [
+      4.8,
+      4.0,
+      1.6
+     ]
+    },
+    {
+     "cid": "1488",
+     "name": "大**",
+     "data_time": "2026-12-30 11:31:44",
+     "init": [
+      4.6,
+      4.2,
+      1.68
+     ],
+     "live": [
+      4.9,
+      4.3,
+      1.67
+     ]
+    },
+    {
+     "cid": "18",
+     "name": "必*",
+     "data_time": "2026-12-30 05:25:09",
+     "init": [
+      3.25,
+      3.0,
+      1.7
+     ],
+     "live": [
+      5.0,
+      4.2,
+      1.65
+     ]
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "data_time": "2026-12-30 11:42:56",
+     "init": [
+      4.4,
+      3.9,
+      1.69
+     ],
+     "live": [
+      4.6,
+      4.1,
+      1.67
+     ]
+    },
+    {
+     "cid": "1259",
+     "name": "1****",
+     "data_time": "2026-12-29 23:52:32",
+     "init": [
+      5.25,
+      4.43,
+      1.67
+     ],
+     "live": [
+      5.13,
+      4.42,
+      1.68
+     ]
+    },
+    {
+     "cid": "103",
+     "name": "E*****",
+     "data_time": "2026-12-30 11:31:23",
+     "init": [
+      4.5,
+      4.1,
+      1.68
+     ],
+     "live": [
+      4.75,
+      4.2,
+      1.67
+     ]
+    }
+   ],
+   "yazhi": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.25,
+      "handicap_text": "受半球 升",
+      "handicap_ref": 0.5,
+      "away_water": 0.6
+     },
+     "init": {
+      "home_water": 0.73,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 1.0
+     },
+     "live_time": "12-30 00:03",
+     "init_time": "12-20 03:37"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.02,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.82
+     },
+     "init": {
+      "home_water": 0.95,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.89
+     },
+     "live_time": "12-30 11:56",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.3,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.55
+     },
+     "init": {
+      "home_water": 1.15,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.61
+     },
+     "live_time": "12-28 07:04",
+     "init_time": "12-27 17:43"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.03,
+      "handicap_text": "受半球/一球 升",
+      "handicap_ref": 0.75,
+      "away_water": 0.83
+     },
+     "init": {
+      "home_water": 0.83,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 1.03
+     },
+     "live_time": "12-30 11:39",
+     "init_time": "12-20 02:20"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 0.73,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 1.0
+     },
+     "init": {
+      "home_water": 0.65,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 1.1
+     },
+     "live_time": "12-30 11:33",
+     "init_time": "12-21 21:39"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.05,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.84
+     },
+     "init": {
+      "home_water": 0.96,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.92
+     },
+     "live_time": "12-30 12:03",
+     "init_time": "12-21 09:45"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.03,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.84
+     },
+     "init": {
+      "home_water": 0.98,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.86
+     },
+     "live_time": "12-30 11:25",
+     "init_time": "12-24 19:04"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 0.79,
+      "handicap_text": "受一球 升",
+      "handicap_ref": 1.0,
+      "away_water": 1.05
+     },
+     "init": {
+      "home_water": 0.73,
+      "handicap_text": "受一球/球半",
+      "handicap_ref": 1.25,
+      "away_water": 1.3
+     },
+     "live_time": "12-30 09:43",
+     "init_time": "12-20 01:43"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.0,
+      "handicap_text": "受半球/一球 升",
+      "handicap_ref": 0.75,
+      "away_water": 0.8
+     },
+     "init": {
+      "home_water": 0.81,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.98
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-20 02:22"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.03,
+      "handicap_text": "受半球/一球 降",
+      "handicap_ref": 0.75,
+      "away_water": 0.88
+     },
+     "init": {
+      "home_water": 0.95,
+      "handicap_text": "受半球",
+      "handicap_ref": 0.5,
+      "away_water": 0.87
+     },
+     "live_time": "12-30 11:23",
+     "init_time": "12-21 04:09"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.06,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.84
+     },
+     "init": {
+      "home_water": 1.0,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.9
+     },
+     "live_time": "12-30 11:25",
+     "init_time": "12-21 21:25"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.03,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.87
+     },
+     "init": {
+      "home_water": 0.94,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.94
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-21 04:49"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 0.79,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.98
+     },
+     "init": {
+      "home_water": 0.83,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 0.93
+     },
+     "live_time": "12-30 00:53",
+     "init_time": "12-28 19:31"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.07,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.83
+     },
+     "init": {
+      "home_water": 0.94,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.94
+     },
+     "live_time": "12-30 12:01",
+     "init_time": "12-21 04:58"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.0,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.79
+     },
+     "init": {
+      "home_water": 0.89,
+      "handicap_text": "受半球/一球",
+      "handicap_ref": 0.75,
+      "away_water": 0.87
+     },
+     "live_time": "12-30 11:33",
+     "init_time": "12-16 04:28"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:03:46",
+     "live": {
+      "home_water": 1.06,
+      "handicap_text": "受半球/一球 升",
+      "handicap_ref": 0.75,
+      "away_water": 0.84
+     },
+     "init": {
+      "home_water": 0.86,
+      "handicap_text": "受一球",
+      "handicap_ref": 1.0,
+      "away_water": 1.02
+     },
+     "live_time": "12-30 11:36",
+     "init_time": "12-20 08:38"
+    }
+   ],
+   "daxiao": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.6,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.25
+     },
+     "init": {
+      "over_water": 1.1,
+      "line_text": "3.5",
+      "line": 3.5,
+      "under_water": 0.67
+     },
+     "live_time": "12-30 12:03",
+     "init_time": "12-20 01:58"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.01,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.79
+     },
+     "init": {
+      "over_water": 0.91,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.89
+     },
+     "live_time": "12-30 11:56",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.6,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.25
+     },
+     "init": {
+      "over_water": 0.55,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.3
+     },
+     "live_time": "12-29 14:02",
+     "init_time": "12-27 06:09"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.0,
+      "line_text": "3↓",
+      "line": 3.0,
+      "under_water": 0.85
+     },
+     "init": {
+      "over_water": 1.03,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.83
+     },
+     "live_time": "12-30 06:11",
+     "init_time": "12-20 02:20"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.6,
+      "line_text": "2.5↓",
+      "line": 2.5,
+      "under_water": 1.3
+     },
+     "init": {
+      "over_water": 1.35,
+      "line_text": "3.5",
+      "line": 3.5,
+      "under_water": 0.55
+     },
+     "live_time": "12-29 14:09",
+     "init_time": "12-21 21:31"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.04,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.84
+     },
+     "init": {
+      "over_water": 0.95,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.91
+     },
+     "live_time": "12-30 05:44",
+     "init_time": "12-21 09:45"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.06,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.8
+     },
+     "init": {
+      "over_water": 0.93,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.89
+     },
+     "live_time": "12-30 11:25",
+     "init_time": "12-24 19:04"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.0,
+      "line_text": "3↓",
+      "line": 3.0,
+      "under_water": 0.8
+     },
+     "init": {
+      "over_water": 0.91,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.88
+     },
+     "live_time": "12-30 11:24",
+     "init_time": "12-20 02:22"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.34,
+      "line_text": "3/3.5↓",
+      "line": 3.25,
+      "under_water": 0.7
+     },
+     "init": {
+      "over_water": 1.28,
+      "line_text": "3.5",
+      "line": 3.5,
+      "under_water": 0.74
+     },
+     "live_time": "12-29 23:52",
+     "init_time": "12-20 01:43"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.08,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.83
+     },
+     "init": {
+      "over_water": 0.91,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.89
+     },
+     "live_time": "12-30 11:23",
+     "init_time": "12-21 04:09"
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.0,
+      "line_text": "3↓",
+      "line": 3.0,
+      "under_water": 0.85
+     },
+     "init": {
+      "over_water": 0.97,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.78
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-20 00:56"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.08,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.8
+     },
+     "init": {
+      "over_water": 0.96,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.92
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-21 21:25"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.07,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.83
+     },
+     "init": {
+      "over_water": 0.97,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.89
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-21 04:49"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.07,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.67
+     },
+     "init": {
+      "over_water": 1.07,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.67
+     },
+     "live_time": "12-28 19:30",
+     "init_time": "12-28 19:30"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.06,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.82
+     },
+     "init": {
+      "over_water": 0.97,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.89
+     },
+     "live_time": "12-30 11:57",
+     "init_time": "12-21 04:58"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.03,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.77
+     },
+     "init": {
+      "over_water": 0.83,
+      "line_text": "3",
+      "line": 3.0,
+      "under_water": 0.94
+     },
+     "live_time": "12-30 11:58",
+     "init_time": "12-16 04:28"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.04,
+      "line_text": "3↓",
+      "line": 3.0,
+      "under_water": 0.84
+     },
+     "init": {
+      "over_water": 0.95,
+      "line_text": "3/3.5",
+      "line": 3.25,
+      "under_water": 0.91
+     },
+     "live_time": "12-30 05:47",
+     "init_time": "12-20 08:38"
+    }
+   ],
+   "urls": {
+    "ouzhi": "https://odds.500.com/fenxi/ouzhi-1420611.shtml",
+    "yazhi": "https://odds.500.com/fenxi/yazhi-1420611.shtml",
+    "daxiao": "https://odds.500.com/fenxi/daxiao-1420611.shtml"
+   }
+  },
+  "周三009": {
+   "fid": "1438267",
+   "titles": {
+    "ouzhi": "埃斯托里尔VS艾华卡(2026/2027葡超)-百家欧指-500彩票网",
+    "yazhi": "埃斯托里尔VS艾华卡(2026/2027葡超)-亚指对比-500彩票网",
+    "daxiao": "埃斯托里尔VS艾华卡(2026/2027葡超)-大小对比-500彩票网"
+   },
+   "ouzhi": [
+    {
+     "cid": "1",
+     "name": "官*",
+     "data_time": "2026-12-30 09:16:12",
+     "init": [
+      2.5,
+      3.2,
+      2.34
+     ],
+     "live": [
+      2.5,
+      3.2,
+      2.34
+     ]
+    },
+    {
+     "cid": "293",
+     "name": "威***",
+     "data_time": "2026-12-28 17:22:51",
+     "init": [
+      2.63,
+      3.25,
+      2.5
+     ],
+     "live": [
+      2.5,
+      3.25,
+      2.63
+     ]
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "data_time": "2026-12-26 23:42:42",
+     "init": [
+      2.38,
+      3.48,
+      2.41
+     ],
+     "live": [
+      2.37,
+      3.47,
+      2.42
+     ]
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "data_time": "2026-12-30 06:02:10",
+     "init": [
+      2.75,
+      3.5,
+      2.4
+     ],
+     "live": [
+      2.5,
+      3.5,
+      2.7
+     ]
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "data_time": "2026-12-30 11:19:27",
+     "init": [
+      2.55,
+      3.3,
+      2.63
+     ],
+     "live": [
+      2.5,
+      3.3,
+      2.75
+     ]
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "data_time": "2026-12-28 21:31:26",
+     "init": [
+      2.65,
+      3.4,
+      2.6
+     ],
+     "live": [
+      2.55,
+      3.4,
+      2.7
+     ]
+    },
+    {
+     "cid": "8",
+     "name": "S***",
+     "data_time": "2026-12-25 04:29:06",
+     "init": [
+      2.5,
+      3.25,
+      2.6
+     ],
+     "live": [
+      2.5,
+      3.25,
+      2.6
+     ]
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "data_time": "2026-12-29 02:16:07",
+     "init": [
+      2.73,
+      3.55,
+      2.31
+     ],
+     "live": [
+      2.41,
+      3.55,
+      2.61
+     ]
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "data_time": "2026-12-30 06:16:43",
+     "init": [
+      2.5,
+      3.3,
+      2.6
+     ],
+     "live": [
+      2.48,
+      3.2,
+      2.7
+     ]
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "data_time": "2026-12-28 21:29:44",
+     "init": [
+      2.55,
+      3.3,
+      2.5
+     ],
+     "live": [
+      2.45,
+      3.3,
+      2.6
+     ]
+    },
+    {
+     "cid": "12",
+     "name": "O*****",
+     "data_time": "2026-12-30 04:35:05",
+     "init": [
+      2.5,
+      3.3,
+      2.6
+     ],
+     "live": [
+      2.45,
+      3.4,
+      2.6
+     ]
+    },
+    {
+     "cid": "11",
+     "name": "B***",
+     "data_time": "2026-12-30 05:17:19",
+     "init": [
+      2.75,
+      3.5,
+      2.37
+     ],
+     "live": [
+      2.5,
+      3.4,
+      2.65
+     ]
+    },
+    {
+     "cid": "13",
+     "name": "G**********",
+     "data_time": "2026-12-30 05:24:35",
+     "init": [
+      2.5,
+      3.4,
+      2.6
+     ],
+     "live": [
+      2.5,
+      3.4,
+      2.65
+     ]
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "data_time": "2026-12-30 04:15:41",
+     "init": [
+      2.9,
+      3.44,
+      2.37
+     ],
+     "live": [
+      2.6,
+      3.42,
+      2.8
+     ]
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "data_time": "2026-12-29 16:15:56",
+     "init": [
+      2.5,
+      3.1,
+      2.6
+     ],
+     "live": [
+      2.55,
+      3.1,
+      2.65
+     ]
+    },
+    {
+     "cid": "14",
+     "name": "C****",
+     "data_time": "2026-12-30 04:44:48",
+     "init": [
+      2.8,
+      3.5,
+      2.4
+     ],
+     "live": [
+      2.5,
+      3.5,
+      2.7
+     ]
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "data_time": "2026-12-30 06:16:28",
+     "init": [
+      2.63,
+      3.17,
+      2.35
+     ],
+     "live": [
+      2.43,
+      3.21,
+      2.64
+     ]
+    },
+    {
+     "cid": "291",
+     "name": "U***********",
+     "data_time": "2026-12-29 21:16:15",
+     "init": [
+      2.55,
+      3.35,
+      2.65
+     ],
+     "live": [
+      2.5,
+      3.3,
+      2.63
+     ]
+    },
+    {
+     "cid": "275",
+     "name": "S****************",
+     "data_time": "2026-12-30 05:20:19",
+     "init": [
+      2.75,
+      3.5,
+      2.37
+     ],
+     "live": [
+      2.5,
+      3.4,
+      2.65
+     ]
+    },
+    {
+     "cid": "127",
+     "name": "I**********",
+     "data_time": "2026-12-24 22:14:13",
+     "init": [
+      2.85,
+      3.4,
+      2.3
+     ],
+     "live": [
+      2.54,
+      3.4,
+      2.56
+     ]
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "data_time": "2026-12-30 08:24:45",
+     "init": [
+      2.85,
+      3.4,
+      2.3
+     ],
+     "live": [
+      2.42,
+      3.4,
+      2.69
+     ]
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "data_time": "2026-12-27 19:30:35",
+     "init": [
+      2.45,
+      3.15,
+      2.45
+     ],
+     "live": [
+      2.45,
+      3.15,
+      2.45
+     ]
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "data_time": "2026-12-30 08:25:50",
+     "init": [
+      2.85,
+      3.4,
+      2.3
+     ],
+     "live": [
+      2.42,
+      3.4,
+      2.69
+     ]
+    },
+    {
+     "cid": "15",
+     "name": "E******",
+     "data_time": "2026-12-28 17:54:41",
+     "init": [
+      2.45,
+      3.25,
+      2.65
+     ],
+     "live": [
+      2.45,
+      3.25,
+      2.65
+     ]
+    },
+    {
+     "cid": "1487",
+     "name": "8*******",
+     "data_time": "2026-12-28 17:54:34",
+     "init": [
+      2.75,
+      3.25,
+      2.45
+     ],
+     "live": [
+      2.5,
+      3.25,
+      2.62
+     ]
+    },
+    {
+     "cid": "1488",
+     "name": "大**",
+     "data_time": "2026-12-25 17:10:40",
+     "init": [
+      2.65,
+      3.45,
+      2.65
+     ],
+     "live": [
+      2.65,
+      3.45,
+      2.65
+     ]
+    },
+    {
+     "cid": "18",
+     "name": "必*",
+     "data_time": "2026-12-30 04:25:32",
+     "init": [
+      2.62,
+      3.3,
+      2.4
+     ],
+     "live": [
+      2.55,
+      3.4,
+      2.7
+     ]
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "data_time": "2026-12-30 10:12:07",
+     "init": [
+      2.55,
+      3.2,
+      2.6
+     ],
+     "live": [
+      2.55,
+      3.3,
+      2.7
+     ]
+    },
+    {
+     "cid": "1259",
+     "name": "1****",
+     "data_time": "2026-12-28 17:18:43",
+     "init": [
+      2.74,
+      3.31,
+      2.74
+     ],
+     "live": [
+      2.64,
+      3.44,
+      2.77
+     ]
+    },
+    {
+     "cid": "103",
+     "name": "E*****",
+     "data_time": "2026-12-29 17:16:46",
+     "init": [
+      2.6,
+      3.4,
+      2.6
+     ],
+     "live": [
+      2.55,
+      3.45,
+      2.7
+     ]
+    }
+   ],
+   "yazhi": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.75,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.85
+     },
+     "init": {
+      "home_water": 0.91,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.8
+     },
+     "live_time": "12-28 17:27",
+     "init_time": "12-22 06:46"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.87,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.91
+     },
+     "init": {
+      "home_water": 0.88,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.9
+     },
+     "live_time": "12-26 23:43",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 1.45,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.5
+     },
+     "init": {
+      "home_water": 1.45,
+      "handicap_text": "半球",
+      "handicap_ref": -0.5,
+      "away_water": 0.48
+     },
+     "live_time": "12-29 04:56",
+     "init_time": "12-27 18:01"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.83,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 1.03
+     },
+     "init": {
+      "home_water": 0.88,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.98
+     },
+     "live_time": "12-30 09:27",
+     "init_time": "12-21 23:45"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.83,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.9
+     },
+     "init": {
+      "home_water": 0.9,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.83
+     },
+     "live_time": "12-28 21:32",
+     "init_time": "12-23 05:20"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.86,
+      "handicap_text": "平手 升",
+      "handicap_ref": 0.0,
+      "away_water": 1.03
+     },
+     "init": {
+      "home_water": 0.82,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 1.06
+     },
+     "live_time": "12-30 12:03",
+     "init_time": "12-23 07:28"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.84,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 1.0
+     },
+     "init": {
+      "home_water": 0.9,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.92
+     },
+     "live_time": "12-30 04:16",
+     "init_time": "12-27 05:52"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.89,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.98
+     },
+     "init": {
+      "home_water": 0.94,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.94
+     },
+     "live_time": "12-28 17:19",
+     "init_time": "12-21 20:58"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.84,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.97
+     },
+     "init": {
+      "home_water": 0.93,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.88
+     },
+     "live_time": "12-29 17:02",
+     "init_time": "12-23 04:22"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.87,
+      "handicap_text": "平手 升",
+      "handicap_ref": 0.0,
+      "away_water": 1.02
+     },
+     "init": {
+      "home_water": 0.78,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 1.05
+     },
+     "live_time": "12-30 04:15",
+     "init_time": "12-23 05:11"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.86,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 1.02
+     },
+     "init": {
+      "home_water": 0.97,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.91
+     },
+     "live_time": "12-29 17:00",
+     "init_time": "12-23 22:43"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.85,
+      "handicap_text": "平手 升",
+      "handicap_ref": 0.0,
+      "away_water": 1.04
+     },
+     "init": {
+      "home_water": 0.82,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 1.04
+     },
+     "live_time": "12-30 12:02",
+     "init_time": "12-23 13:38"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.9,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.9
+     },
+     "init": {
+      "home_water": 0.88,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.88
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-28 01:06"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.85,
+      "handicap_text": "平手 升",
+      "handicap_ref": 0.0,
+      "away_water": 1.04
+     },
+     "init": {
+      "home_water": 0.72,
+      "handicap_text": "受平手/半球",
+      "handicap_ref": 0.25,
+      "away_water": 1.16
+     },
+     "live_time": "12-30 08:24",
+     "init_time": "12-23 13:56"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.82,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.97
+     },
+     "init": {
+      "home_water": 0.87,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.87
+     },
+     "live_time": "12-30 08:25",
+     "init_time": "12-21 23:04"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:52",
+     "live": {
+      "home_water": 0.9,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 1.0
+     },
+     "init": {
+      "home_water": 0.92,
+      "handicap_text": "平手",
+      "handicap_ref": 0.0,
+      "away_water": 0.94
+     },
+     "live_time": "12-30 12:01",
+     "init_time": "12-22 00:48"
+    }
+   ],
+   "daxiao": [
+    {
+     "cid": "293",
+     "name": "威***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.73,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.73,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "live_time": "12-22 04:10",
+     "init_time": "12-22 04:10"
+    },
+    {
+     "cid": "5",
+     "name": "*门",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.8,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.92
+     },
+     "init": {
+      "over_water": 0.8,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.92
+     },
+     "live_time": "12-25 16:09",
+     "init_time": "12-25 16:09"
+    },
+    {
+     "cid": "2",
+     "name": "立*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.8,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.91
+     },
+     "init": {
+      "over_water": 0.8,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.91
+     },
+     "live_time": "12-23 17:41",
+     "init_time": "12-23 17:41"
+    },
+    {
+     "cid": "3",
+     "name": "B*****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.88,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.98
+     },
+     "init": {
+      "over_water": 0.9,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.95
+     },
+     "live_time": "12-28 18:56",
+     "init_time": "12-21 23:45"
+    },
+    {
+     "cid": "4",
+     "name": "I**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.8,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.95
+     },
+     "init": {
+      "over_water": 0.8,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.95
+     },
+     "live_time": "12-23 05:20",
+     "init_time": "12-23 05:20"
+    },
+    {
+     "cid": "280",
+     "name": "*冠",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.9,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.96
+     },
+     "init": {
+      "over_water": 0.86,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "live_time": "12-29 23:34",
+     "init_time": "12-23 07:28"
+    },
+    {
+     "cid": "9",
+     "name": "易**",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.97
+     },
+     "init": {
+      "over_water": 0.84,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.97
+     },
+     "live_time": "12-28 12:21",
+     "init_time": "12-27 05:52"
+    },
+    {
+     "cid": "6",
+     "name": "伟*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.88,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.99
+     },
+     "init": {
+      "over_water": 0.9,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.97
+     },
+     "live_time": "12-29 18:01",
+     "init_time": "12-23 04:22"
+    },
+    {
+     "cid": "1484",
+     "name": "o***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.9,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.98
+     },
+     "init": {
+      "over_water": 0.89,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.99
+     },
+     "live_time": "12-24 15:21",
+     "init_time": "12-21 20:58"
+    },
+    {
+     "cid": "1055",
+     "name": "P*********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.89,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.98
+     },
+     "init": {
+      "over_water": 0.84,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.97
+     },
+     "live_time": "12-30 04:15",
+     "init_time": "12-23 05:11"
+    },
+    {
+     "cid": "16",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.84,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.94
+     },
+     "init": {
+      "over_water": 0.81,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.9
+     },
+     "live_time": "12-29 04:16",
+     "init_time": "12-21 22:06"
+    },
+    {
+     "cid": "651",
+     "name": "利*",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.86,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "init": {
+      "over_water": 0.86,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.0
+     },
+     "live_time": "12-25 00:01",
+     "init_time": "12-25 00:01"
+    },
+    {
+     "cid": "140",
+     "name": "M*************",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.82,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.05
+     },
+     "init": {
+      "over_water": 0.86,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.98
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-23 13:40"
+    },
+    {
+     "cid": "122",
+     "name": "香***",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.85,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.85
+     },
+     "init": {
+      "over_water": 0.85,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.85
+     },
+     "live_time": "12-27 19:30",
+     "init_time": "12-27 19:30"
+    },
+    {
+     "cid": "502",
+     "name": "1**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.86,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 1.01
+     },
+     "init": {
+      "over_water": 0.86,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.98
+     },
+     "live_time": "12-30 04:16",
+     "init_time": "12-23 13:56"
+    },
+    {
+     "cid": "863",
+     "name": "1****",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 0.83,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.95
+     },
+     "init": {
+      "over_water": 0.87,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.87
+     },
+     "live_time": "12-30 04:17",
+     "init_time": "12-21 23:04"
+    },
+    {
+     "cid": "537",
+     "name": "W**********",
+     "dt": "2026-12-30 12:04:51",
+     "live": {
+      "over_water": 1.02,
+      "line_text": "2.5/3↑",
+      "line": 2.75,
+      "under_water": 0.86
+     },
+     "init": {
+      "over_water": 0.89,
+      "line_text": "2.5",
+      "line": 2.5,
+      "under_water": 0.95
+     },
+     "live_time": "12-30 12:04",
+     "init_time": "12-22 00:48"
+    }
+   ],
+   "urls": {
+    "ouzhi": "https://odds.500.com/fenxi/ouzhi-1438267.shtml",
+    "yazhi": "https://odds.500.com/fenxi/yazhi-1438267.shtml",
+    "daxiao": "https://odds.500.com/fenxi/daxiao-1438267.shtml"
+   }
+  }
+ }
+}

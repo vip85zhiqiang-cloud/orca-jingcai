@@ -1,0 +1,1209 @@
+{
+ "runAt": "2026-12-29T23:43:00+08:00",
+ "dataCutoffTime": "2026-12-29 23:43 CST (官方赔率各场最近更新时间见 updateTime，最早 09:58，最晚 21:55)",
+ "sources": {
+  "竞彩官方赛程与赔率": "webapi.sporttery.cn getMatchCalculatorV1 (成功)",
+  "官方赛果": "lottery.gov.cn 足球赛果开奖页 (成功, 更新 20:03)",
+  "多公司欧赔/亚盘": "获取失败(拦截/无公开接口)",
+  "必发/交易市场": "暂无公开数据"
+ },
+ "modelVersion": "v0.1",
+ "matches": [
+  {
+   "matchNum": "周二002",
+   "matchDate": "2026-12-30",
+   "matchTime": "02:00:00",
+   "league": "英冠",
+   "home": "雷克斯汉姆",
+   "away": "布莱克本",
+   "status": "Selling",
+   "had": {
+    "h": 1.61,
+    "d": 3.32,
+    "a": 4.6,
+    "updateTime": "21:02:03"
+   },
+   "hhad": {
+    "goalLine": "-1",
+    "h": 3.31,
+    "d": 3.08,
+    "a": 1.95,
+    "updateTime": "21:12:11"
+   },
+   "devig1x2": {
+    "home": 0.545,
+    "draw": 0.2643,
+    "away": 0.1907
+   },
+   "devigHandicap": [
+    0.2651,
+    0.2849,
+    0.45
+   ],
+   "lean": "主胜",
+   "strength": "中",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 1.58,
+    "d": 3.35,
+    "a": 4.8,
+    "updateTime": "16:50:05"
+   },
+   "hadDelta": {
+    "h": 0.03,
+    "d": -0.03,
+    "a": -0.2
+   },
+   "devigDeltaPp": {
+    "home": -1.0,
+    "draw": 0.2,
+    "away": 0.8
+   }
+  },
+  {
+   "matchNum": "周二003",
+   "matchDate": "2026-12-30",
+   "matchTime": "02:45:00",
+   "league": "葡超",
+   "home": "卡萨皮亚",
+   "away": "法马利康",
+   "status": "Selling",
+   "had": {
+    "h": 2.95,
+    "d": 2.89,
+    "a": 2.2,
+    "updateTime": "20:17:42"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 1.5,
+    "d": 3.74,
+    "a": 4.9,
+    "updateTime": "20:17:47"
+   },
+   "devig1x2": {
+    "home": 0.2975,
+    "draw": 0.3036,
+    "away": 0.3989
+   },
+   "devigHandicap": [
+    0.5858,
+    0.2349,
+    0.1793
+   ],
+   "lean": "客胜",
+   "strength": "弱",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 2.88,
+    "d": 2.92,
+    "a": 2.23,
+    "updateTime": "15:24:37"
+   },
+   "hadDelta": {
+    "h": 0.07,
+    "d": -0.03,
+    "a": -0.03
+   },
+   "devigDeltaPp": {
+    "home": -0.8,
+    "draw": 0.3,
+    "away": 0.5
+   }
+  },
+  {
+   "matchNum": "周二004",
+   "matchDate": "2026-12-30",
+   "matchTime": "03:30:00",
+   "league": "英超",
+   "home": "赫尔城",
+   "away": "利兹联",
+   "status": "Selling",
+   "had": {
+    "h": 4.22,
+    "d": 3.05,
+    "a": 1.74,
+    "updateTime": "18:49:01"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 1.79,
+    "d": 3.41,
+    "a": 3.48,
+    "updateTime": "18:49:10"
+   },
+   "devig1x2": {
+    "home": 0.2079,
+    "draw": 0.2877,
+    "away": 0.5043
+   },
+   "devigHandicap": [
+    0.4904,
+    0.2574,
+    0.2522
+   ],
+   "lean": "客胜",
+   "strength": "中",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 4.35,
+    "d": 3.15,
+    "a": 1.69,
+    "updateTime": "16:44:43"
+   },
+   "hadDelta": {
+    "h": -0.13,
+    "d": -0.1,
+    "a": 0.05
+   },
+   "devigDeltaPp": {
+    "home": 0.6,
+    "draw": 0.9,
+    "away": -1.5
+   }
+  },
+  {
+   "matchNum": "周二005",
+   "matchDate": "2026-12-30",
+   "matchTime": "03:45:00",
+   "league": "英冠",
+   "home": "伯恩利",
+   "away": "林肯城",
+   "status": "Selling",
+   "had": {
+    "h": 2.0,
+    "d": 3.04,
+    "a": 3.22,
+    "updateTime": "21:21:14"
+   },
+   "hhad": {
+    "goalLine": "-1",
+    "h": 4.15,
+    "d": 3.76,
+    "a": 1.58,
+    "updateTime": "09:58:06"
+   },
+   "devig1x2": {
+    "home": 0.4388,
+    "draw": 0.2887,
+    "away": 0.2725
+   },
+   "devigHandicap": [
+    0.2114,
+    0.2333,
+    0.5553
+   ],
+   "lean": "主胜",
+   "strength": "弱",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 2.05,
+    "d": 3.1,
+    "a": 3.04,
+    "updateTime": "17:00:43"
+   },
+   "hadDelta": {
+    "h": -0.05,
+    "d": -0.06,
+    "a": 0.18
+   },
+   "devigDeltaPp": {
+    "home": 1.1,
+    "draw": 0.6,
+    "away": -1.6
+   }
+  },
+  {
+   "matchNum": "周二006",
+   "matchDate": "2026-12-30",
+   "matchTime": "03:45:00",
+   "league": "英冠",
+   "home": "米德尔斯堡",
+   "away": "博尔顿",
+   "status": "Selling",
+   "had": {
+    "h": 1.24,
+    "d": 5.1,
+    "a": 7.3,
+    "updateTime": "09:58:04"
+   },
+   "hhad": {
+    "goalLine": "-1",
+    "h": 1.89,
+    "d": 3.54,
+    "a": 3.05,
+    "updateTime": "21:34:54"
+   },
+   "devig1x2": {
+    "home": 0.7077,
+    "draw": 0.1721,
+    "away": 0.1202
+   },
+   "devigHandicap": [
+    0.4643,
+    0.2479,
+    0.2877
+   ],
+   "lean": "主胜",
+   "strength": "强",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 1.24,
+    "d": 5.1,
+    "a": 7.3,
+    "updateTime": "09:58:04"
+   },
+   "hadDelta": {
+    "h": 0.0,
+    "d": 0.0,
+    "a": 0.0
+   },
+   "devigDeltaPp": {
+    "home": 0.0,
+    "draw": 0.0,
+    "away": 0.0
+   }
+  },
+  {
+   "matchNum": "周二007",
+   "matchDate": "2026-12-30",
+   "matchTime": "03:45:00",
+   "league": "英冠",
+   "home": "诺维奇",
+   "away": "查尔顿",
+   "status": "Selling",
+   "had": {
+    "h": 1.37,
+    "d": 4.25,
+    "a": 5.75,
+    "updateTime": "18:57:50"
+   },
+   "hhad": {
+    "goalLine": "-1",
+    "h": 2.38,
+    "d": 3.06,
+    "a": 2.55,
+    "updateTime": "18:57:55"
+   },
+   "devig1x2": {
+    "home": 0.6408,
+    "draw": 0.2066,
+    "away": 0.1527
+   },
+   "devigHandicap": [
+    0.3689,
+    0.2869,
+    0.3443
+   ],
+   "lean": "主胜",
+   "strength": "强",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 1.4,
+    "d": 4.1,
+    "a": 5.55,
+    "updateTime": "09:58:04"
+   },
+   "hadDelta": {
+    "h": -0.03,
+    "d": 0.15,
+    "a": 0.2
+   },
+   "devigDeltaPp": {
+    "home": 1.3,
+    "draw": -0.8,
+    "away": -0.6
+   }
+  },
+  {
+   "matchNum": "周二008",
+   "matchDate": "2026-12-30",
+   "matchTime": "03:45:00",
+   "league": "英冠",
+   "home": "斯旺西",
+   "away": "女王公园巡游者",
+   "status": "Selling",
+   "had": {
+    "h": 1.82,
+    "d": 3.2,
+    "a": 3.6,
+    "updateTime": "20:10:59"
+   },
+   "hhad": {
+    "goalLine": "-1",
+    "h": 3.68,
+    "d": 3.45,
+    "a": 1.73,
+    "updateTime": "21:26:55"
+   },
+   "devig1x2": {
+    "home": 0.4821,
+    "draw": 0.2742,
+    "away": 0.2437
+   },
+   "devigHandicap": [
+    0.2384,
+    0.2543,
+    0.5072
+   ],
+   "lean": "主胜",
+   "strength": "弱",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 1.91,
+    "d": 3.2,
+    "a": 3.3,
+    "updateTime": "15:52:06"
+   },
+   "hadDelta": {
+    "h": -0.09,
+    "d": 0.0,
+    "a": 0.3
+   },
+   "devigDeltaPp": {
+    "home": 2.2,
+    "draw": -0.0,
+    "away": -2.2
+   }
+  },
+  {
+   "matchNum": "周二009",
+   "matchDate": "2026-12-30",
+   "matchTime": "03:45:00",
+   "league": "英冠",
+   "home": "德比郡",
+   "away": "谢菲尔德联",
+   "status": "Selling",
+   "had": {
+    "h": 3.35,
+    "d": 3.05,
+    "a": 1.95,
+    "updateTime": "21:55:35"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 1.64,
+    "d": 3.43,
+    "a": 4.2,
+    "updateTime": "19:49:26"
+   },
+   "devig1x2": {
+    "home": 0.262,
+    "draw": 0.2878,
+    "away": 0.4502
+   },
+   "devigHandicap": [
+    0.5352,
+    0.2559,
+    0.209
+   ],
+   "lean": "客胜",
+   "strength": "弱",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 3.35,
+    "d": 3.15,
+    "a": 1.91,
+    "updateTime": "17:56:13"
+   },
+   "hadDelta": {
+    "h": 0.0,
+    "d": -0.1,
+    "a": 0.04
+   },
+   "devigDeltaPp": {
+    "home": 0.0,
+    "draw": 0.9,
+    "away": -0.9
+   }
+  },
+  {
+   "matchNum": "周二010",
+   "matchDate": "2026-12-30",
+   "matchTime": "03:45:00",
+   "league": "英冠",
+   "home": "布里斯托尔城",
+   "away": "斯托克城",
+   "status": "Selling",
+   "had": {
+    "h": 3.23,
+    "d": 3.15,
+    "a": 1.95,
+    "updateTime": "17:53:52"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 1.61,
+    "d": 3.57,
+    "a": 4.2,
+    "updateTime": "20:22:41"
+   },
+   "devig1x2": {
+    "home": 0.2716,
+    "draw": 0.2785,
+    "away": 0.4499
+   },
+   "devigHandicap": [
+    0.5452,
+    0.2459,
+    0.209
+   ],
+   "lean": "客胜",
+   "strength": "弱",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 3.23,
+    "d": 3.15,
+    "a": 1.95,
+    "updateTime": "17:53:52"
+   },
+   "hadDelta": {
+    "h": 0.0,
+    "d": 0.0,
+    "a": 0.0
+   },
+   "devigDeltaPp": {
+    "home": 0.0,
+    "draw": 0.0,
+    "away": 0.0
+   }
+  },
+  {
+   "matchNum": "周二011",
+   "matchDate": "2026-12-30",
+   "matchTime": "03:45:00",
+   "league": "英冠",
+   "home": "米尔沃尔",
+   "away": "朴次茅斯",
+   "status": "Selling",
+   "had": {
+    "h": 1.7,
+    "d": 3.25,
+    "a": 4.1,
+    "updateTime": "19:57:44"
+   },
+   "hhad": {
+    "goalLine": "-1",
+    "h": 3.6,
+    "d": 3.18,
+    "a": 1.83,
+    "updateTime": "19:57:56"
+   },
+   "devig1x2": {
+    "home": 0.5161,
+    "draw": 0.2699,
+    "away": 0.214
+   },
+   "devigHandicap": [
+    0.2439,
+    0.2762,
+    0.4799
+   ],
+   "lean": "主胜",
+   "strength": "中",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 1.8,
+    "d": 3.1,
+    "a": 3.82,
+    "updateTime": "17:37:21"
+   },
+   "hadDelta": {
+    "h": -0.1,
+    "d": 0.15,
+    "a": 0.28
+   },
+   "devigDeltaPp": {
+    "home": 2.9,
+    "draw": -1.3,
+    "away": -1.6
+   }
+  },
+  {
+   "matchNum": "周二012",
+   "matchDate": "2026-12-30",
+   "matchTime": "03:45:00",
+   "league": "英冠",
+   "home": "沃特福德",
+   "away": "伍尔弗汉普顿",
+   "status": "Selling",
+   "had": {
+    "h": 5.0,
+    "d": 3.95,
+    "a": 1.46,
+    "updateTime": "20:20:07"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 2.24,
+    "d": 3.32,
+    "a": 2.55,
+    "updateTime": "20:20:15"
+   },
+   "devig1x2": {
+    "home": 0.1757,
+    "draw": 0.2224,
+    "away": 0.6018
+   },
+   "devigHandicap": [
+    0.3917,
+    0.2643,
+    0.3441
+   ],
+   "lean": "客胜",
+   "strength": "中",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 5.4,
+    "d": 4.0,
+    "a": 1.42,
+    "updateTime": "09:58:04"
+   },
+   "hadDelta": {
+    "h": -0.4,
+    "d": -0.05,
+    "a": 0.04
+   },
+   "devigDeltaPp": {
+    "home": 1.3,
+    "draw": 0.3,
+    "away": -1.6
+   }
+  },
+  {
+   "matchNum": "周二013",
+   "matchDate": "2026-12-30",
+   "matchTime": "04:00:00",
+   "league": "英冠",
+   "home": "伯明翰",
+   "away": "加的夫城",
+   "status": "Selling",
+   "had": {
+    "h": 1.67,
+    "d": 3.95,
+    "a": 3.48,
+    "updateTime": "20:13:15"
+   },
+   "hhad": {
+    "goalLine": "-1",
+    "h": 3.05,
+    "d": 3.62,
+    "a": 1.87,
+    "updateTime": "20:13:24"
+   },
+   "devig1x2": {
+    "home": 0.5256,
+    "draw": 0.2222,
+    "away": 0.2522
+   },
+   "devigHandicap": [
+    0.2879,
+    0.2426,
+    0.4696
+   ],
+   "lean": "主胜",
+   "strength": "中",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 1.7,
+    "d": 3.87,
+    "a": 3.42,
+    "updateTime": "12:30:37"
+   },
+   "hadDelta": {
+    "h": -0.03,
+    "d": 0.08,
+    "a": 0.06
+   },
+   "devigDeltaPp": {
+    "home": 0.9,
+    "draw": -0.5,
+    "away": -0.5
+   }
+  },
+  {
+   "matchNum": "周二014",
+   "matchDate": "2026-12-30",
+   "matchTime": "04:15:00",
+   "league": "英超",
+   "home": "埃弗顿",
+   "away": "曼彻斯特城",
+   "status": "Selling",
+   "had": {
+    "h": 5.05,
+    "d": 4.3,
+    "a": 1.41,
+    "updateTime": "21:09:58"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 2.35,
+    "d": 3.3,
+    "a": 2.44,
+    "updateTime": "21:09:54"
+   },
+   "devig1x2": {
+    "home": 0.1737,
+    "draw": 0.204,
+    "away": 0.6222
+   },
+   "devigHandicap": [
+    0.3738,
+    0.2662,
+    0.36
+   ],
+   "lean": "客胜",
+   "strength": "强",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 5.3,
+    "d": 4.22,
+    "a": 1.4,
+    "updateTime": "17:12:31"
+   },
+   "hadDelta": {
+    "h": -0.25,
+    "d": 0.08,
+    "a": 0.01
+   },
+   "devigDeltaPp": {
+    "home": 0.8,
+    "draw": -0.4,
+    "away": -0.4
+   }
+  },
+  {
+   "matchNum": "周二015",
+   "matchDate": "2026-12-30",
+   "matchTime": "04:15:00",
+   "league": "英冠",
+   "home": "南安普敦",
+   "away": "西汉姆联",
+   "status": "Selling",
+   "had": {
+    "h": 2.5,
+    "d": 2.99,
+    "a": 2.47,
+    "updateTime": "21:50:48"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 1.38,
+    "d": 4.5,
+    "a": 5.2,
+    "updateTime": "21:09:22"
+   },
+   "devig1x2": {
+    "home": 0.3511,
+    "draw": 0.2936,
+    "away": 0.3554
+   },
+   "devigHandicap": [
+    0.6361,
+    0.1951,
+    0.1688
+   ],
+   "lean": "客胜",
+   "strength": "弱",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 2.5,
+    "d": 3.15,
+    "a": 2.37,
+    "updateTime": "16:52:39"
+   },
+   "hadDelta": {
+    "h": 0.0,
+    "d": -0.16,
+    "a": 0.1
+   },
+   "devigDeltaPp": {
+    "home": 0.0,
+    "draw": 1.5,
+    "away": -1.5
+   }
+  },
+  {
+   "matchNum": "周二016",
+   "matchDate": "2026-12-30",
+   "matchTime": "04:45:00",
+   "league": "葡超",
+   "home": "本菲卡",
+   "away": "里斯本竞技",
+   "status": "Selling",
+   "had": {
+    "h": 1.55,
+    "d": 3.45,
+    "a": 4.9,
+    "updateTime": "21:15:14"
+   },
+   "hhad": {
+    "goalLine": "-1",
+    "h": 2.92,
+    "d": 3.12,
+    "a": 2.1,
+    "updateTime": "21:15:10"
+   },
+   "devig1x2": {
+    "home": 0.5664,
+    "draw": 0.2545,
+    "away": 0.1792
+   },
+   "devigHandicap": [
+    0.3006,
+    0.2814,
+    0.418
+   ],
+   "lean": "主胜",
+   "strength": "中",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 1.55,
+    "d": 3.6,
+    "a": 4.61,
+    "updateTime": "17:50:53"
+   },
+   "hadDelta": {
+    "h": 0.0,
+    "d": -0.15,
+    "a": 0.29
+   },
+   "devigDeltaPp": {
+    "home": 0.0,
+    "draw": 1.1,
+    "away": -1.1
+   }
+  },
+  {
+   "matchNum": "周三001",
+   "matchDate": "2026-12-30",
+   "matchTime": "16:40:00",
+   "league": "澳超",
+   "home": "布里斯班狮吼",
+   "away": "珀斯光荣",
+   "status": "Selling",
+   "had": {
+    "h": 1.7,
+    "d": 3.54,
+    "a": 3.72,
+    "updateTime": "09:58:04"
+   },
+   "hhad": {
+    "goalLine": "-1",
+    "h": 3.17,
+    "d": 3.6,
+    "a": 1.83,
+    "updateTime": "09:58:06"
+   },
+   "devig1x2": {
+    "home": 0.5162,
+    "draw": 0.2479,
+    "away": 0.2359
+   },
+   "devigHandicap": [
+    0.2768,
+    0.2437,
+    0.4795
+   ],
+   "lean": "主胜",
+   "strength": "中",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 1.7,
+    "d": 3.54,
+    "a": 3.72,
+    "updateTime": "09:58:04"
+   },
+   "hadDelta": {
+    "h": 0.0,
+    "d": 0.0,
+    "a": 0.0
+   },
+   "devigDeltaPp": {
+    "home": 0.0,
+    "draw": 0.0,
+    "away": 0.0
+   }
+  },
+  {
+   "matchNum": "周三002",
+   "matchDate": "2026-12-31",
+   "matchTime": "03:30:00",
+   "league": "英超",
+   "home": "曼彻斯特联",
+   "away": "桑德兰",
+   "status": "Selling",
+   "had": {
+    "h": 1.41,
+    "d": 4.1,
+    "a": 5.4,
+    "updateTime": "09:58:04"
+   },
+   "hhad": {
+    "goalLine": "-1",
+    "h": 2.34,
+    "d": 3.4,
+    "a": 2.4,
+    "updateTime": "09:58:06"
+   },
+   "devig1x2": {
+    "home": 0.623,
+    "draw": 0.2143,
+    "away": 0.1627
+   },
+   "devigHandicap": [
+    0.3755,
+    0.2584,
+    0.3661
+   ],
+   "lean": "主胜",
+   "strength": "强",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 1.41,
+    "d": 4.1,
+    "a": 5.4,
+    "updateTime": "09:58:04"
+   },
+   "hadDelta": {
+    "h": 0.0,
+    "d": 0.0,
+    "a": 0.0
+   },
+   "devigDeltaPp": {
+    "home": 0.0,
+    "draw": 0.0,
+    "away": 0.0
+   }
+  },
+  {
+   "matchNum": "周三003",
+   "matchDate": "2026-12-31",
+   "matchTime": "03:30:00",
+   "league": "英超",
+   "home": "考文垂",
+   "away": "布伦特福德",
+   "status": "Selling",
+   "had": {
+    "h": 4.1,
+    "d": 3.75,
+    "a": 1.59,
+    "updateTime": "09:58:04"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 2.0,
+    "d": 3.55,
+    "a": 2.8,
+    "updateTime": "09:58:06"
+   },
+   "devig1x2": {
+    "home": 0.214,
+    "draw": 0.234,
+    "away": 0.5519
+   },
+   "devigHandicap": [
+    0.439,
+    0.2473,
+    0.3136
+   ],
+   "lean": "客胜",
+   "strength": "中",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 4.1,
+    "d": 3.75,
+    "a": 1.59,
+    "updateTime": "09:58:04"
+   },
+   "hadDelta": {
+    "h": 0.0,
+    "d": 0.0,
+    "a": 0.0
+   },
+   "devigDeltaPp": {
+    "home": 0.0,
+    "draw": 0.0,
+    "away": 0.0
+   }
+  },
+  {
+   "matchNum": "周三004",
+   "matchDate": "2026-12-31",
+   "matchTime": "03:30:00",
+   "league": "英超",
+   "home": "水晶宫",
+   "away": "伯恩茅斯",
+   "status": "Selling",
+   "had": {
+    "h": 3.5,
+    "d": 3.45,
+    "a": 1.78,
+    "updateTime": "09:58:04"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 1.76,
+    "d": 3.6,
+    "a": 3.42,
+    "updateTime": "09:58:06"
+   },
+   "devig1x2": {
+    "home": 0.2512,
+    "draw": 0.2548,
+    "away": 0.4939
+   },
+   "devigHandicap": [
+    0.4991,
+    0.244,
+    0.2569
+   ],
+   "lean": "客胜",
+   "strength": "弱",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 3.5,
+    "d": 3.45,
+    "a": 1.78,
+    "updateTime": "09:58:04"
+   },
+   "hadDelta": {
+    "h": 0.0,
+    "d": 0.0,
+    "a": 0.0
+   },
+   "devigDeltaPp": {
+    "home": 0.0,
+    "draw": 0.0,
+    "away": 0.0
+   }
+  },
+  {
+   "matchNum": "周三005",
+   "matchDate": "2026-12-31",
+   "matchTime": "03:30:00",
+   "league": "英超",
+   "home": "纽卡斯尔联",
+   "away": "诺丁汉森林",
+   "status": "Selling",
+   "had": {
+    "h": 1.88,
+    "d": 3.3,
+    "a": 3.28,
+    "updateTime": "21:24:07"
+   },
+   "hhad": {
+    "goalLine": "-1",
+    "h": 3.81,
+    "d": 3.55,
+    "a": 1.68,
+    "updateTime": "21:24:12"
+   },
+   "devig1x2": {
+    "home": 0.4667,
+    "draw": 0.2659,
+    "away": 0.2675
+   },
+   "devigHandicap": [
+    0.2304,
+    0.2472,
+    0.5224
+   ],
+   "lean": "主胜",
+   "strength": "弱",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 1.92,
+    "d": 3.25,
+    "a": 3.22,
+    "updateTime": "09:58:04"
+   },
+   "hadDelta": {
+    "h": -0.04,
+    "d": 0.05,
+    "a": 0.06
+   },
+   "devigDeltaPp": {
+    "home": 1.0,
+    "draw": -0.4,
+    "away": -0.5
+   }
+  },
+  {
+   "matchNum": "周三006",
+   "matchDate": "2026-12-31",
+   "matchTime": "03:30:00",
+   "league": "英超",
+   "home": "富勒姆",
+   "away": "阿森纳",
+   "status": "Selling",
+   "had": {
+    "h": 6.45,
+    "d": 4.2,
+    "a": 1.34,
+    "updateTime": "20:38:53"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 2.65,
+    "d": 3.4,
+    "a": 2.14,
+    "updateTime": "20:39:03"
+   },
+   "devig1x2": {
+    "home": 0.1361,
+    "draw": 0.209,
+    "away": 0.655
+   },
+   "devigHandicap": [
+    0.3314,
+    0.2583,
+    0.4103
+   ],
+   "lean": "客胜",
+   "strength": "强",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 6.35,
+    "d": 4.15,
+    "a": 1.35,
+    "updateTime": "09:58:04"
+   },
+   "hadDelta": {
+    "h": 0.1,
+    "d": 0.05,
+    "a": -0.01
+   },
+   "devigDeltaPp": {
+    "home": -0.2,
+    "draw": -0.3,
+    "away": 0.5
+   }
+  },
+  {
+   "matchNum": "周三007",
+   "matchDate": "2026-12-31",
+   "matchTime": "04:15:00",
+   "league": "英超",
+   "home": "阿斯顿维拉",
+   "away": "利物浦",
+   "status": "Selling",
+   "had": {
+    "h": 2.4,
+    "d": 3.62,
+    "a": 2.24,
+    "updateTime": "21:20:29"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 1.48,
+    "d": 4.25,
+    "a": 4.4,
+    "updateTime": "21:20:36"
+   },
+   "devig1x2": {
+    "home": 0.3657,
+    "draw": 0.2425,
+    "away": 0.3918
+   },
+   "devigHandicap": [
+    0.5936,
+    0.2067,
+    0.1997
+   ],
+   "lean": "客胜",
+   "strength": "弱",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 2.46,
+    "d": 3.68,
+    "a": 2.17,
+    "updateTime": "09:58:04"
+   },
+   "hadDelta": {
+    "h": -0.06,
+    "d": -0.06,
+    "a": 0.07
+   },
+   "devigDeltaPp": {
+    "home": 0.9,
+    "draw": 0.4,
+    "away": -1.3
+   }
+  },
+  {
+   "matchNum": "周三008",
+   "matchDate": "2026-12-31",
+   "matchTime": "04:15:00",
+   "league": "英超",
+   "home": "伊普斯维奇",
+   "away": "切尔西",
+   "status": "Selling",
+   "had": {
+    "h": 4.97,
+    "d": 4.1,
+    "a": 1.44,
+    "updateTime": "21:21:58"
+   },
+   "hhad": {
+    "goalLine": "+1",
+    "h": 2.33,
+    "d": 3.5,
+    "a": 2.36,
+    "updateTime": "21:22:05"
+   },
+   "devig1x2": {
+    "home": 0.1766,
+    "draw": 0.214,
+    "away": 0.6094
+   },
+   "devigHandicap": [
+    0.3769,
+    0.2509,
+    0.3721
+   ],
+   "lean": "客胜",
+   "strength": "中",
+   "anomalyScore": null,
+   "anomalyNote": "单一官方来源、仅两时点快照，无法按多源模型评分",
+   "prevHad": {
+    "h": 4.85,
+    "d": 4.05,
+    "a": 1.46,
+    "updateTime": "09:58:04"
+   },
+   "hadDelta": {
+    "h": 0.12,
+    "d": 0.05,
+    "a": -0.02
+   },
+   "devigDeltaPp": {
+    "home": -0.5,
+    "draw": -0.3,
+    "away": 0.8
+   }
+  }
+ ]
+}

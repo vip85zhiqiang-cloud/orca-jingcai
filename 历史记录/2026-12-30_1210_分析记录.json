@@ -1,0 +1,1045 @@
+{
+ "runAt": "2026-12-30T12:15:00+08:00",
+ "official_source": "webapi.sporttery.cn getMatchCalculatorV1 (+ channel=c)",
+ "results_source": "https://www.lottery.gov.cn/jc/zqsgkj/ (2026-12-30 09:16:37)",
+ "market_source": "500彩票网 odds.500.com fenxi ouzhi/yazhi/daxiao 页面（2026-12-30 12:05-12:10抓取）",
+ "modelVersion": "v0.1（未调整，样本不足）",
+ "matches": {
+  "周三001": {
+   "official": {
+    "had": [
+     1.68,
+     3.48,
+     3.9
+    ],
+    "devig": [
+     0.5225949542556141,
+     0.25228721929581366,
+     0.22511782644857223
+    ],
+    "prevHad": [
+     1.7,
+     3.54,
+     3.72
+    ],
+    "hhad": {
+     "a": "1.90",
+     "af": "1",
+     "d": "3.38",
+     "df": "-1",
+     "goalLine": "-1",
+     "goalLineValue": "-1.00",
+     "h": "3.18",
+     "hf": "0",
+     "updateDate": "2026-12-30",
+     "updateTime": "11:53:08"
+    },
+    "ttgOver25": 0.6070236636071896,
+    "updated": "2026-12-30 09:15:42"
+   },
+   "market500": {
+    "ouzhi_n": 29,
+    "init_avg_odds": [
+     1.86,
+     3.67,
+     3.71
+    ],
+    "live_avg_odds": [
+     1.84,
+     3.7,
+     3.85
+    ],
+    "init_devig": [
+     0.4980029909333136,
+     0.25232534047872374,
+     0.24967166858796266
+    ],
+    "live_devig": [
+     0.5067768979699415,
+     0.25150483665046514,
+     0.2417182653795933
+    ],
+    "devig_delta_pp": [
+     0.8773907036627893,
+     -0.08205038282586008,
+     -0.7953403208369375
+    ],
+    "home_prob_sigma_pp": 1.0512536698747272,
+    "yazhi_n": 16,
+    "yazhi_init_avg_ref": -0.484375,
+    "yazhi_live_avg_ref": -0.53125,
+    "yazhi_up": 1,
+    "yazhi_down": 0,
+    "yazhi_mode_live": [
+     [
+      "半球",
+      14
+     ],
+     [
+      "半球/一球 升",
+      1
+     ],
+     [
+      "半球/一球",
+      1
+     ]
+    ],
+    "yazhi_home_water_avg": 0.87,
+    "yazhi_away_water_avg": 0.96,
+    "daxiao_n": 17,
+    "daxiao_init_avg_line": 2.6911764705882355,
+    "daxiao_live_avg_line": 2.7058823529411766,
+    "daxiao_line_up": 1,
+    "daxiao_line_down": 0,
+    "daxiao_mode_live": [
+     [
+      "2.5/3",
+      13
+     ],
+     [
+      "2.5",
+      3
+     ],
+     [
+      "2.5/3↑",
+      1
+     ]
+    ],
+    "daxiao_over_water_avg": 0.87,
+    "daxiao_under_water_avg": 0.94
+   },
+   "lean": "主胜",
+   "strength": "中",
+   "confidenceProxy": 52,
+   "anomalyScore_v01": 35.7,
+   "anomalyComponents": {
+    "欧赔共识变动": 5.3,
+    "欧赔公司同步性": 14.5,
+    "亚盘盘口变化": 4.7,
+    "大小球盘线变化": 0.7,
+    "公司间分歧": 10.5,
+    "欧亚方向背离": 0
+   }
+  },
+  "周三002": {
+   "official": {
+    "had": [
+     1.41,
+     4.1,
+     5.4
+    ],
+    "devig": [
+     0.6230476994512453,
+     0.2142676234698185,
+     0.16268467707893625
+    ],
+    "prevHad": [
+     1.41,
+     4.1,
+     5.4
+    ],
+    "hhad": {
+     "a": "2.43",
+     "af": "0",
+     "d": "3.30",
+     "df": "0",
+     "goalLine": "-1",
+     "goalLineValue": "-1.00",
+     "h": "2.36",
+     "hf": "0",
+     "updateDate": "2026-12-30",
+     "updateTime": "09:18:05"
+    },
+    "ttgOver25": 0.6102513459331406,
+    "updated": "2026-12-29 09:58:04"
+   },
+   "market500": {
+    "ouzhi_n": 29,
+    "init_avg_odds": [
+     1.65,
+     3.87,
+     4.83
+    ],
+    "live_avg_odds": [
+     1.57,
+     4.24,
+     5.33
+    ],
+    "init_devig": [
+     0.564243108044791,
+     0.24152629527820044,
+     0.19423059667700848
+    ],
+    "live_devig": [
+     0.6009267676543715,
+     0.222138106137884,
+     0.17693512620774451
+    ],
+    "devig_delta_pp": [
+     3.668365960958042,
+     -1.9388189140316425,
+     -1.7295470469263967
+    ],
+    "home_prob_sigma_pp": 1.0108285244846114,
+    "yazhi_n": 16,
+    "yazhi_init_avg_ref": -0.796875,
+    "yazhi_live_avg_ref": -0.96875,
+    "yazhi_up": 11,
+    "yazhi_down": 0,
+    "yazhi_mode_live": [
+     [
+      "一球 升",
+      11
+     ],
+     [
+      "一球",
+      4
+     ],
+     [
+      "半球",
+      1
+     ]
+    ],
+    "yazhi_home_water_avg": 0.93,
+    "yazhi_away_water_avg": 0.9,
+    "daxiao_n": 17,
+    "daxiao_init_avg_line": 2.661764705882353,
+    "daxiao_live_avg_line": 2.7205882352941178,
+    "daxiao_line_up": 3,
+    "daxiao_line_down": 0,
+    "daxiao_mode_live": [
+     [
+      "2.5/3",
+      11
+     ],
+     [
+      "2.5",
+      3
+     ],
+     [
+      "2.5/3↑",
+      2
+     ]
+    ],
+    "daxiao_over_water_avg": 0.81,
+    "daxiao_under_water_avg": 1.03
+   },
+   "lean": "主胜",
+   "strength": "强",
+   "confidenceProxy": 62,
+   "anomalyScore_v01": 71.5,
+   "anomalyComponents": {
+    "欧赔共识变动": 22.0,
+    "欧赔公司同步性": 19.3,
+    "亚盘盘口变化": 17.2,
+    "大小球盘线变化": 2.9,
+    "公司间分歧": 10.1,
+    "欧亚方向背离": 0
+   }
+  },
+  "周三003": {
+   "official": {
+    "had": [
+     4.35,
+     3.85,
+     1.54
+    ],
+    "devig": [
+     0.2018348623853211,
+     0.2280471821756225,
+     0.5701179554390563
+    ],
+    "prevHad": [
+     4.1,
+     3.75,
+     1.59
+    ],
+    "hhad": {
+     "a": "2.65",
+     "af": "0",
+     "d": "3.45",
+     "df": "-1",
+     "goalLine": "+1",
+     "goalLineValue": "+1.00",
+     "h": "2.12",
+     "hf": "1",
+     "updateDate": "2026-12-30",
+     "updateTime": "11:46:26"
+    },
+    "ttgOver25": 0.6257608514030397,
+    "updated": "2026-12-30 11:02:38"
+   },
+   "market500": {
+    "ouzhi_n": 29,
+    "init_avg_odds": [
+     3.83,
+     3.81,
+     1.83
+    ],
+    "live_avg_odds": [
+     4.37,
+     4.0,
+     1.72
+    ],
+    "init_devig": [
+     0.24414316712656295,
+     0.24491805219641677,
+     0.5109387806770203
+    ],
+    "live_devig": [
+     0.21583790864128732,
+     0.23532833807483902,
+     0.5488337532838736
+    ],
+    "devig_delta_pp": [
+     -2.8305258485275626,
+     -0.9589714121577747,
+     3.789497260685337
+    ],
+    "home_prob_sigma_pp": 0.9890536246874477,
+    "yazhi_n": 16,
+    "yazhi_init_avg_ref": 0.59375,
+    "yazhi_live_avg_ref": 0.71875,
+    "yazhi_up": 0,
+    "yazhi_down": 8,
+    "yazhi_mode_live": [
+     [
+      "受半球/一球 降",
+      8
+     ],
+     [
+      "受半球/一球",
+      6
+     ],
+     [
+      "受半球",
+      2
+     ]
+    ],
+    "yazhi_home_water_avg": 0.95,
+    "yazhi_away_water_avg": 0.89,
+    "daxiao_n": 17,
+    "daxiao_init_avg_line": 3.0,
+    "daxiao_live_avg_line": 2.926470588235294,
+    "daxiao_line_up": 0,
+    "daxiao_line_down": 2,
+    "daxiao_mode_live": [
+     [
+      "3",
+      12
+     ],
+     [
+      "2.5",
+      2
+     ],
+     [
+      "2.5↓",
+      1
+     ]
+    ],
+    "daxiao_over_water_avg": 0.92,
+    "daxiao_under_water_avg": 0.94
+   },
+   "lean": "客胜",
+   "strength": "中",
+   "confidenceProxy": 57,
+   "anomalyScore_v01": 68.1,
+   "anomalyComponents": {
+    "欧赔共识变动": 22.7,
+    "欧赔公司同步性": 19.3,
+    "亚盘盘口变化": 12.5,
+    "大小球盘线变化": 3.7,
+    "公司间分歧": 9.9,
+    "欧亚方向背离": 0
+   }
+  },
+  "周三004": {
+   "official": {
+    "had": [
+     3.5,
+     3.45,
+     1.78
+    ],
+    "devig": [
+     0.2512067413891843,
+     0.2548474188006218,
+     0.4939458398101939
+    ],
+    "prevHad": [
+     3.5,
+     3.45,
+     1.78
+    ],
+    "hhad": {
+     "a": "3.42",
+     "af": "0",
+     "d": "3.60",
+     "df": "0",
+     "goalLine": "+1",
+     "goalLineValue": "+1.00",
+     "h": "1.76",
+     "hf": "0",
+     "updateDate": "2026-12-29",
+     "updateTime": "09:58:06"
+    },
+    "ttgOver25": 0.5832430616984943,
+    "updated": "2026-12-29 09:58:04"
+   },
+   "market500": {
+    "ouzhi_n": 29,
+    "init_avg_odds": [
+     3.39,
+     3.64,
+     2.01
+    ],
+    "live_avg_odds": [
+     3.57,
+     3.65,
+     1.97
+    ],
+    "init_devig": [
+     0.27625351957325833,
+     0.2576169648774767,
+     0.4661295155492649
+    ],
+    "live_devig": [
+     0.2641200830415987,
+     0.2577231424264132,
+     0.47815677453198807
+    ],
+    "devig_delta_pp": [
+     -1.2133436531659658,
+     0.010617754893649245,
+     1.2027258982723166
+    ],
+    "home_prob_sigma_pp": 0.8928949466633744,
+    "yazhi_n": 16,
+    "yazhi_init_avg_ref": 0.4375,
+    "yazhi_live_avg_ref": 0.46875,
+    "yazhi_up": 0,
+    "yazhi_down": 2,
+    "yazhi_mode_live": [
+     [
+      "受半球",
+      12
+     ],
+     [
+      "受半球 降",
+      2
+     ],
+     [
+      "受平手/半球",
+      2
+     ]
+    ],
+    "yazhi_home_water_avg": 0.9,
+    "yazhi_away_water_avg": 0.95,
+    "daxiao_n": 17,
+    "daxiao_init_avg_line": 2.6911764705882355,
+    "daxiao_live_avg_line": 2.7058823529411766,
+    "daxiao_line_up": 1,
+    "daxiao_line_down": 0,
+    "daxiao_mode_live": [
+     [
+      "2.5/3",
+      13
+     ],
+     [
+      "2.5",
+      3
+     ],
+     [
+      "2.5/3↑",
+      1
+     ]
+    ],
+    "daxiao_over_water_avg": 0.84,
+    "daxiao_under_water_avg": 1.0
+   },
+   "lean": "客胜",
+   "strength": "弱",
+   "confidenceProxy": 49,
+   "anomalyScore_v01": 37.9,
+   "anomalyComponents": {
+    "欧赔共识变动": 7.3,
+    "欧赔公司同步性": 17.9,
+    "亚盘盘口变化": 3.1,
+    "大小球盘线变化": 0.7,
+    "公司间分歧": 8.9,
+    "欧亚方向背离": 0
+   }
+  },
+  "周三005": {
+   "official": {
+    "had": [
+     1.88,
+     3.3,
+     3.28
+    ],
+    "devig": [
+     0.46666436726106303,
+     0.26585727589418134,
+     0.2674783568447556
+    ],
+    "prevHad": [
+     1.88,
+     3.3,
+     3.28
+    ],
+    "hhad": {
+     "a": "1.68",
+     "af": "0",
+     "d": "3.55",
+     "df": "0",
+     "goalLine": "-1",
+     "goalLineValue": "-1.00",
+     "h": "3.81",
+     "hf": "0",
+     "updateDate": "2026-12-29",
+     "updateTime": "21:24:12"
+    },
+    "ttgOver25": 0.5543179744023785,
+    "updated": "2026-12-29 21:24:07"
+   },
+   "market500": {
+    "ouzhi_n": 29,
+    "init_avg_odds": [
+     2.1,
+     3.49,
+     3.24
+    ],
+    "live_avg_odds": [
+     2.08,
+     3.48,
+     3.4
+    ],
+    "init_devig": [
+     0.44408799384533587,
+     0.2678702060995533,
+     0.28804180005511076
+    ],
+    "live_devig": [
+     0.4524330075249759,
+     0.270449232727917,
+     0.2771177597471072
+    ],
+    "devig_delta_pp": [
+     0.8345013679640023,
+     0.25790266283636787,
+     -1.092404030800359
+    ],
+    "home_prob_sigma_pp": 0.6108890108233112,
+    "yazhi_n": 16,
+    "yazhi_init_avg_ref": -0.3125,
+    "yazhi_live_avg_ref": -0.3125,
+    "yazhi_up": 2,
+    "yazhi_down": 2,
+    "yazhi_mode_live": [
+     [
+      "平手/半球",
+      10
+     ],
+     [
+      "半球",
+      2
+     ],
+     [
+      "平手/半球 降",
+      2
+     ]
+    ],
+    "yazhi_home_water_avg": 0.88,
+    "yazhi_away_water_avg": 0.97,
+    "daxiao_n": 17,
+    "daxiao_init_avg_line": 2.676470588235294,
+    "daxiao_live_avg_line": 2.5294117647058822,
+    "daxiao_line_up": 0,
+    "daxiao_line_down": 10,
+    "daxiao_mode_live": [
+     [
+      "2.5↓",
+      10
+     ],
+     [
+      "2.5",
+      5
+     ],
+     [
+      "2.5/3",
+      2
+     ]
+    ],
+    "daxiao_over_water_avg": 0.84,
+    "daxiao_under_water_avg": 0.99
+   },
+   "lean": "主胜",
+   "strength": "弱",
+   "confidenceProxy": 47,
+   "anomalyScore_v01": 37.3,
+   "anomalyComponents": {
+    "欧赔共识变动": 6.6,
+    "欧赔公司同步性": 17.2,
+    "亚盘盘口变化": 0.0,
+    "大小球盘线变化": 7.4,
+    "公司间分歧": 6.1,
+    "欧亚方向背离": 0
+   }
+  },
+  "周三006": {
+   "official": {
+    "had": [
+     6.75,
+     4.4,
+     1.31
+    ],
+    "devig": [
+     0.1300937785652218,
+     0.19957568302619255,
+     0.6703305384085856
+    ],
+    "prevHad": [
+     6.45,
+     4.2,
+     1.34
+    ],
+    "hhad": {
+     "a": "2.08",
+     "af": "-1",
+     "d": "3.40",
+     "df": "0",
+     "goalLine": "+1",
+     "goalLineValue": "+1.00",
+     "h": "2.74",
+     "hf": "1",
+     "updateDate": "2026-12-30",
+     "updateTime": "11:27:16"
+    },
+    "ttgOver25": 0.5667882768503633,
+    "updated": "2026-12-30 11:27:08"
+   },
+   "market500": {
+    "ouzhi_n": 29,
+    "init_avg_odds": [
+     5.52,
+     4.12,
+     1.55
+    ],
+    "live_avg_odds": [
+     6.42,
+     4.29,
+     1.49
+    ],
+    "init_devig": [
+     0.17085702307201847,
+     0.2270297247150459,
+     0.6021132522129357
+    ],
+    "live_devig": [
+     0.14730992594316303,
+     0.2196991787680705,
+     0.6329908952887664
+    ],
+    "devig_delta_pp": [
+     -2.354709712885544,
+     -0.7330545946975409,
+     3.087764307583074
+    ],
+    "home_prob_sigma_pp": 0.8206509050348331,
+    "yazhi_n": 16,
+    "yazhi_init_avg_ref": 0.953125,
+    "yazhi_live_avg_ref": 1.046875,
+    "yazhi_up": 0,
+    "yazhi_down": 6,
+    "yazhi_mode_live": [
+     [
+      "受一球",
+      8
+     ],
+     [
+      "受一球 降",
+      6
+     ],
+     [
+      "受球半",
+      1
+     ]
+    ],
+    "yazhi_home_water_avg": 0.94,
+    "yazhi_away_water_avg": 0.88,
+    "daxiao_n": 17,
+    "daxiao_init_avg_line": 2.676470588235294,
+    "daxiao_live_avg_line": 2.5588235294117645,
+    "daxiao_line_up": 1,
+    "daxiao_line_down": 9,
+    "daxiao_mode_live": [
+     [
+      "2.5↓",
+      9
+     ],
+     [
+      "2.5",
+      4
+     ],
+     [
+      "2.5/3",
+      3
+     ]
+    ],
+    "daxiao_over_water_avg": 0.86,
+    "daxiao_under_water_avg": 0.96
+   },
+   "lean": "客胜",
+   "strength": "强",
+   "confidenceProxy": 67,
+   "anomalyScore_v01": 58.6,
+   "anomalyComponents": {
+    "欧赔共识变动": 18.5,
+    "欧赔公司同步性": 16.6,
+    "亚盘盘口变化": 9.4,
+    "大小球盘线变化": 5.9,
+    "公司间分歧": 8.2,
+    "欧亚方向背离": 0
+   }
+  },
+  "周三007": {
+   "official": {
+    "had": [
+     2.38,
+     3.33,
+     2.39
+    ],
+    "devig": [
+     0.36893145376246395,
+     0.2636807387251244,
+     0.36738780751241173
+    ],
+    "prevHad": [
+     2.4,
+     3.62,
+     2.24
+    ],
+    "hhad": {
+     "a": "4.80",
+     "af": "1",
+     "d": "4.40",
+     "df": "1",
+     "goalLine": "+1",
+     "goalLineValue": "+1.00",
+     "h": "1.42",
+     "hf": "-1",
+     "updateDate": "2026-12-30",
+     "updateTime": "11:19:39"
+    },
+    "ttgOver25": 0.6954337702683928,
+    "updated": "2026-12-30 11:45:05"
+   },
+   "market500": {
+    "ouzhi_n": 29,
+    "init_avg_odds": [
+     2.66,
+     3.78,
+     2.34
+    ],
+    "live_avg_odds": [
+     2.49,
+     3.79,
+     2.51
+    ],
+    "init_devig": [
+     0.3521187288476565,
+     0.24760762571058711,
+     0.4002736454417563
+    ],
+    "live_devig": [
+     0.3771447881607745,
+     0.24842394212184368,
+     0.37443126971738183
+    ],
+    "devig_delta_pp": [
+     2.502605931311802,
+     0.0816316411256568,
+     -2.5842375724374476
+    ],
+    "home_prob_sigma_pp": 0.8215856595076161,
+    "yazhi_n": 16,
+    "yazhi_init_avg_ref": 0.140625,
+    "yazhi_live_avg_ref": 0.03125,
+    "yazhi_up": 7,
+    "yazhi_down": 0,
+    "yazhi_mode_live": [
+     [
+      "平手",
+      8
+     ],
+     [
+      "平手 升",
+      7
+     ],
+     [
+      "受半球",
+      1
+     ]
+    ],
+    "yazhi_home_water_avg": 0.88,
+    "yazhi_away_water_avg": 0.96,
+    "daxiao_n": 17,
+    "daxiao_init_avg_line": 3.235294117647059,
+    "daxiao_live_avg_line": 3.25,
+    "daxiao_line_up": 1,
+    "daxiao_line_down": 0,
+    "daxiao_mode_live": [
+     [
+      "3/3.5",
+      12
+     ],
+     [
+      "3.5",
+      3
+     ],
+     [
+      "2.5",
+      1
+     ]
+    ],
+    "daxiao_over_water_avg": 0.89,
+    "daxiao_under_water_avg": 0.97
+   },
+   "lean": "暂不判断",
+   "strength": "无明确倾向",
+   "confidenceProxy": null,
+   "anomalyScore_v01": 54.6,
+   "anomalyComponents": {
+    "欧赔共识变动": 15.5,
+    "欧赔公司同步性": 19.3,
+    "亚盘盘口变化": 10.9,
+    "大小球盘线变化": 0.7,
+    "公司间分歧": 8.2,
+    "欧亚方向背离": 0
+   }
+  },
+  "周三008": {
+   "official": {
+    "had": [
+     4.97,
+     4.1,
+     1.44
+    ],
+    "devig": [
+     0.17656664014977064,
+     0.2140332198888683,
+     0.6094001399613611
+    ],
+    "prevHad": [
+     4.97,
+     4.1,
+     1.44
+    ],
+    "hhad": {
+     "a": "2.36",
+     "af": "0",
+     "d": "3.50",
+     "df": "0",
+     "goalLine": "+1",
+     "goalLineValue": "+1.00",
+     "h": "2.33",
+     "hf": "0",
+     "updateDate": "2026-12-29",
+     "updateTime": "21:22:05"
+    },
+    "ttgOver25": 0.6170750013163676,
+    "updated": "2026-12-29 21:21:58"
+   },
+   "market500": {
+    "ouzhi_n": 29,
+    "init_avg_odds": [
+     4.44,
+     4.04,
+     1.67
+    ],
+    "live_avg_odds": [
+     4.79,
+     4.1,
+     1.65
+    ],
+    "init_devig": [
+     0.2110721708349568,
+     0.23094230282713407,
+     0.5579855263379091
+    ],
+    "live_devig": [
+     0.197154803786038,
+     0.23006133300085826,
+     0.5727838632131037
+    ],
+    "devig_delta_pp": [
+     -1.3917367048918798,
+     -0.0880969826275807,
+     1.4798336875194606
+    ],
+    "home_prob_sigma_pp": 0.8315644069473478,
+    "yazhi_n": 16,
+    "yazhi_init_avg_ref": 0.84375,
+    "yazhi_live_avg_ref": 0.765625,
+    "yazhi_up": 5,
+    "yazhi_down": 1,
+    "yazhi_mode_live": [
+     [
+      "受半球/一球",
+      7
+     ],
+     [
+      "受半球/一球 升",
+      3
+     ],
+     [
+      "受一球",
+      2
+     ]
+    ],
+    "yazhi_home_water_avg": 1.02,
+    "yazhi_away_water_avg": 0.83,
+    "daxiao_n": 17,
+    "daxiao_init_avg_line": 3.1323529411764706,
+    "daxiao_live_avg_line": 2.9411764705882355,
+    "daxiao_line_up": 0,
+    "daxiao_line_down": 7,
+    "daxiao_mode_live": [
+     [
+      "3",
+      8
+     ],
+     [
+      "3↓",
+      4
+     ],
+     [
+      "2.5↓",
+      2
+     ]
+    ],
+    "daxiao_over_water_avg": 0.98,
+    "daxiao_under_water_avg": 0.88
+   },
+   "lean": "客胜",
+   "strength": "中",
+   "confidenceProxy": 61,
+   "anomalyScore_v01": 59.8,
+   "anomalyComponents": {
+    "欧赔共识变动": 8.9,
+    "欧赔公司同步性": 15.2,
+    "亚盘盘口变化": 7.8,
+    "大小球盘线变化": 9.6,
+    "公司间分歧": 8.3,
+    "欧亚方向背离": 10
+   }
+  },
+  "周三009": {
+   "official": {
+    "had": [
+     2.5,
+     3.2,
+     2.34
+    ],
+    "devig": [
+     0.3509232355422251,
+     0.27415877776736336,
+     0.37491798669041143
+    ],
+    "prevHad": null,
+    "hhad": {
+     "a": "5.40",
+     "af": "0",
+     "d": "4.00",
+     "df": "0",
+     "goalLine": "+1",
+     "goalLineValue": "+1.00",
+     "h": "1.42",
+     "hf": "0",
+     "updateDate": "2026-12-30",
+     "updateTime": "09:16:10"
+    },
+    "ttgOver25": 0.5545190903327576,
+    "updated": "2026-12-30 09:16:12"
+   },
+   "market500": {
+    "ouzhi_n": 29,
+    "init_avg_odds": [
+     2.64,
+     3.35,
+     2.49
+    ],
+    "live_avg_odds": [
+     2.5,
+     3.35,
+     2.65
+    ],
+    "init_devig": [
+     0.35152634472402056,
+     0.2765052553375689,
+     0.37196839993841047
+    ],
+    "live_devig": [
+     0.37181018833349916,
+     0.27737621514142047,
+     0.3508135965250803
+    ],
+    "devig_delta_pp": [
+     2.02838436094786,
+     0.08709598038515454,
+     -2.115480341333015
+    ],
+    "home_prob_sigma_pp": 0.621341987312046,
+    "yazhi_n": 16,
+    "yazhi_init_avg_ref": 0.03125,
+    "yazhi_live_avg_ref": -0.03125,
+    "yazhi_up": 4,
+    "yazhi_down": 0,
+    "yazhi_mode_live": [
+     [
+      "平手",
+      11
+     ],
+     [
+      "平手 升",
+      4
+     ],
+     [
+      "半球",
+      1
+     ]
+    ],
+    "yazhi_home_water_avg": 0.89,
+    "yazhi_away_water_avg": 0.95,
+    "daxiao_n": 17,
+    "daxiao_init_avg_line": 2.5,
+    "daxiao_live_avg_line": 2.514705882352941,
+    "daxiao_line_up": 1,
+    "daxiao_line_down": 0,
+    "daxiao_mode_live": [
+     [
+      "2.5",
+      16
+     ],
+     [
+      "2.5/3↑",
+      1
+     ]
+    ],
+    "daxiao_over_water_avg": 0.85,
+    "daxiao_under_water_avg": 0.96
+   },
+   "lean": "暂不判断",
+   "strength": "无明确倾向",
+   "confidenceProxy": null,
+   "anomalyScore_v01": 41.7,
+   "anomalyComponents": {
+    "欧赔共识变动": 12.7,
+    "欧赔公司同步性": 15.9,
+    "亚盘盘口变化": 6.2,
+    "大小球盘线变化": 0.7,
+    "公司间分歧": 6.2,
+    "欧亚方向背离": 0
+   }
+  }
+ }
+}
